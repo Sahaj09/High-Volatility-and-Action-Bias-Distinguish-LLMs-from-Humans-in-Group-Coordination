@@ -1,0 +1,13 @@
+numpy
+matplotlib
+pandas
+tabulate
+pydantic
+langchain
+openai
+ollama
+recursivenamespace
+torch
+torchvision
+torchaudio
+transformers

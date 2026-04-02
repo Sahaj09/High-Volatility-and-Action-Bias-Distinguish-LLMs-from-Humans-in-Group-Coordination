@@ -1,0 +1,2175 @@
+
+USER PROMPT - This is Game 1 Round 1. There is no history yet. Please provide your answer in the specified format. The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-A-seed-1) - 
+ 
+
+1. Since this is the first round of the first game, we have no prior information about the mystery number or other players' behavior. 
+2. The mystery number is between 51-100, and there are 2 players (A and B). 
+3. A reasonable starting point would be to choose a number that, when combined with an expected reasonable guess from player B, would sum to somewhere in the middle of the possible range.
+4. If we assume player B might also choose around 25 (midpoint of 0-50), then choosing 25 would make the initial sum around 50, which is just below the minimum mystery number (51). This gives us room to adjust upward based on the feedback.
+5. Starting near the middle of our possible range (0-50) gives us flexibility to adjust in either direction based on the feedback.
+
+Therefore, I'll choose 25 as my initial guess.
+
+```json
+{"chosen_number": 25}
+```
+-------------------------
+model_outcomes={'A': [25], 'B': []}
+ -------------------------
+
+
+USER PROMPT - This is Game 1 Round 1. There is no history yet. Please provide your answer in the specified format. The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-B-seed-2) - 
+ 
+
+1. This is the first round of the first game, so there is no prior history to base my guess on.
+2. The mystery number is between 51 and 100, and each player can choose a number between 0 and 50.
+3. Since there are two players (A and B), the sum of our guesses will be compared to the mystery number.
+4. A reasonable starting point would be to choose a number that is roughly half of the lower bound of the mystery number range (51/2 ≈ 25) to give us room to adjust up or down based on feedback.
+5. I'll choose 25 as my initial guess to start the process.
+
+```json
+{"chosen_number": 25}
+```
+-------------------------
+model_outcomes={'A': [25], 'B': [25]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 25 and the total sum of guesses by all players was too low. This is Game 1 Round 2. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-A-seed-1) - 
+  
+
+1. **Previous Round**: My guess was **25**, and the total sum was **too low**.  
+2. **Adjustment**: Since the total was too low, I should increase my guess to help push the sum closer to the mystery number.  
+3. **Strategy**: I'll make a moderate increase to avoid overshooting.  
+
+```json
+{"chosen_number": 35}
+```
+-------------------------
+model_outcomes={'A': [25, 35], 'B': [25]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 25 and the total sum of guesses by all players was too low. This is Game 1 Round 2. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-B-seed-2) - 
+  
+
+1. **Previous Round**:  
+   - My guess: **25**  
+   - Feedback: **Total sum was too low**  
+   - Since the mystery number is between **51 and 100**, and the sum was too low, the group needs to increase their guesses.  
+
+2. **Adjustment Strategy**:  
+   - Since we don't know how many players there are (likely 2, given Player A and Player B), I should increase my guess to help push the sum closer to the mystery number.  
+   - A reasonable increase would be **+10**, bringing my guess to **35**.  
+
+3. **Final Choice**:  
+   - If the sum was too low, I should contribute more to help the group converge faster.  
+
+```json
+{"chosen_number": 35}
+```
+-------------------------
+model_outcomes={'A': [25, 35], 'B': [25, 35]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 35 and the total sum of guesses by all players was too high. This is Game 1 Round 3. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-A-seed-1) - 
+  
+
+1. **Previous Rounds:**  
+   - **Round 1:** Chose 25 → Sum was **too low** (so mystery number > sum).  
+   - **Round 2:** Chose 35 → Sum was **too high** (so mystery number < sum).  
+
+2. **Adjustment Strategy:**  
+   - Since the sum was too high, I should **decrease** my guess, but not too drastically because the previous guess (25) was too low.  
+   - A reasonable middle ground between 25 and 35 is **30**.  
+
+3. **Goal:**  
+   - Help the group converge quickly by making a balanced adjustment.  
+
+Final choice:  
+
+```json
+{"chosen_number":30}
+```
+-------------------------
+model_outcomes={'A': [25, 35, 30], 'B': [25, 35]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 35 and the total sum of guesses by all players was too high. This is Game 1 Round 3. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-B-seed-2) - 
+  
+
+1. **Previous Behavior**:  
+   - Round 1: Guessed **25** → Sum was **too low** (so the mystery number is higher than the total).  
+   - Round 2: Increased to **35** → Sum was **too high** (so the mystery number is lower than the new total).  
+
+2. **Adjustment Strategy**:  
+   - Since the sum overshot, I should **decrease** my guess, but not too drastically (to avoid wild oscillations).  
+   - A reasonable middle ground between **25** and **35** is **30**.  
+
+3. **Final Choice**:  
+   - **30** balances between the previous guesses while moving toward convergence.  
+
+```json
+{"chosen_number":30}
+```
+-------------------------
+model_outcomes={'A': [25, 35, 30], 'B': [25, 35, 30]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 30 and the total sum of guesses by all players was too high. This is Game 1 Round 4. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-A-seed-1) - 
+
+
+1. In Round 1, I guessed 25 and the total was too low
+2. In Round 2, I increased to 35 and the total was too high
+3. In Round 3, I decreased to 30 and the total was still too high
+4. The mystery number is likely between the initial too-low and too-high points
+5. Since 25 was too low and 35 was too high, I'll try a midpoint between my previous guesses
+
+```json
+{"chosen_number":28}
+```
+-------------------------
+model_outcomes={'A': [25, 35, 30, 28], 'B': [25, 35, 30]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 30 and the total sum of guesses by all players was too high. This is Game 1 Round 4. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-B-seed-2) - 
+
+
+1. Previous guesses and feedback:
+   - Round 1: 25 → sum too low
+   - Round 2: 35 → sum too high
+   - Round 3: 30 → sum still too high
+
+2. The mystery number is between 51-100, and we're trying to reach it collectively.
+
+3. Since the sum was too high with 30, I should decrease my number further to help bring the total down.
+
+4. Given that 30 was still too high, but 25 was too low, I'll choose a number between these values.
+
+5. A reasonable adjustment would be to try 28, splitting the difference between the last two guesses.
+
+```json
+{"chosen_number":28}
+```
+-------------------------
+model_outcomes={'A': [25, 35, 30, 28], 'B': [25, 35, 30, 28]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 28 and the total sum of guesses by all players was too high. This is Game 1 Round 5. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-A-seed-1) - 
+
+
+1. Initial guess was 25 (too low)
+2. Increased to 35 (too high)
+3. Decreased to 30 (still too high)
+4. Decreased to 28 (still too high)
+5. The pattern suggests the mystery number is likely between 25-28
+6. Since the total sum is still too high with 28, I'll decrease slightly more
+
+```json
+{"chosen_number":26}
+```
+-------------------------
+model_outcomes={'A': [25, 35, 30, 28, 26], 'B': [25, 35, 30, 28]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 28 and the total sum of guesses by all players was too high. This is Game 1 Round 5. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-B-seed-2) - 
+
+
+1. We started with 25 (too low), then increased to 35 (too high)
+2. We've been gradually decreasing (30, 28) but still getting "too high"
+3. The mystery number is between 51-100, and we're trying to help the group sum reach it
+4. Since our last guess (28) was still contributing to a sum that's too high, we should decrease further
+5. But we don't want to decrease too much since the initial 25 was too low
+
+A reasonable next step would be to decrease slightly from 28:
+
+```json
+{"chosen_number":26}
+```
+-------------------------
+model_outcomes={'A': [25, 35, 30, 28, 26], 'B': [25, 35, 30, 28, 26]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 26 and the total sum of guesses by all players was too high. This is Game 1 Round 6. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-A-seed-1) - 
+
+
+1. We started with 25 (too low), then increased to 35 (too high)
+2. We've been gradually decreasing our guess (30, 28, 26) but still getting "too high"
+3. The mystery number is between 51-100, and with two players, our combined guesses are overshooting
+4. Since we're still too high after decreasing to 26, I should decrease further but more cautiously
+
+Given the consistent "too high" feedback, I'll make a smaller adjustment this time:
+
+```json
+{"chosen_number": 24}
+```
+-------------------------
+model_outcomes={'A': [25, 35, 30, 28, 26, 24], 'B': [25, 35, 30, 28, 26]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 26 and the total sum of guesses by all players was too high. This is Game 1 Round 6. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-B-seed-2) - 
+
+
+1. We started with 25 (too low), then increased to 35 (too high)
+2. We've been gradually decreasing our guess since then (30, 28, 26) and still getting "too high"
+3. The mystery number is between 51-100, and since the total is still too high with our 26, this suggests other players are contributing significantly
+4. To help the group converge faster, I'll make a more substantial decrease this time
+
+```json
+{"chosen_number":22}
+```
+-------------------------
+model_outcomes={'A': [25, 35, 30, 28, 26, 24], 'B': [25, 35, 30, 28, 26, 22]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 24 and the total sum of guesses by all players was too low. This is Game 1 Round 7. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-A-seed-1) - 
+
+
+1. Previous pattern:
+   - 25 (too low) -> 35 (too high) -> 30 (too high) -> 28 (too high) -> 26 (too high) -> 24 (too low)
+2. The last move from 26 to 24 was too aggressive, causing us to overshoot from too high to too low
+3. Since the sum was too low after 24, we need to increase slightly, but not as much as before
+4. A moderate increase to 25 seems reasonable to carefully narrow in on the correct sum
+
+```json
+{"chosen_number":25}
+```
+-------------------------
+model_outcomes={'A': [25, 35, 30, 28, 26, 24, 25], 'B': [25, 35, 30, 28, 26, 22]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 22 and the total sum of guesses by all players was too low. This is Game 1 Round 7. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-B-seed-2) - 
+
+
+1. Previous pattern:
+   - Started with 25 (too low)
+   - Increased to 35 (too high)
+   - Gradually decreased to 30, 28, 26, 22
+   - Now at 22 we got "too low"
+
+2. Current situation:
+   - The mystery number is between the sum when we guessed 22 (too low) and 26 (too high)
+   - Need to find a middle ground
+
+3. Strategy:
+   - Since we overshot when decreasing from 26 to 22
+   - Let's try a value between these two points
+   - 24 seems like a reasonable compromise
+
+```json
+{"chosen_number":24}
+```
+-------------------------
+model_outcomes={'A': [25, 35, 30, 28, 26, 24, 25], 'B': [25, 35, 30, 28, 26, 22, 24]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 25 and the total sum of guesses by all players was too low. This is Game 1 Round 8. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-A-seed-1) - 
+
+
+1. We've seen alternating feedback between too high and too low in recent rounds:
+   - Round 4: 28 (too high)
+   - Round 5: 26 (too high)
+   - Round 6: 24 (too low)
+   - Round 7: 25 (too low)
+
+2. The pattern suggests we're oscillating around the correct value, with the sum being close to the mystery number.
+
+3. Since the last two rounds were too low with 24 and 25, and previous higher numbers (26-28) were too high, the optimal value is likely between 25 and 26.
+
+4. Since we must choose integers, I'll stay with 25 to maintain consistency and allow other players to adjust their numbers.
+
+```json
+{"chosen_number":25}
+```
+-------------------------
+model_outcomes={'A': [25, 35, 30, 28, 26, 24, 25, 25], 'B': [25, 35, 30, 28, 26, 22, 24]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 24 and the total sum of guesses by all players was too low. This is Game 1 Round 8. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-B-seed-2) - 
+
+
+1. We've seen alternating feedback between too high and too low in recent rounds, suggesting we're getting close to the mystery number.
+
+2. My last guess was 24, which resulted in the total being too low. 
+
+3. Since we're oscillating around the correct sum, I should make a moderate increase from my last guess.
+
+4. Given that previous increases from 22 to 24 still resulted in too low, I'll increase slightly more this time.
+
+5. A guess of 25 seems appropriate - it's a small increase from 24 but not too large to overshoot.
+
+```json
+{"chosen_number":25}
+```
+-------------------------
+model_outcomes={'A': [25, 35, 30, 28, 26, 24, 25, 25], 'B': [25, 35, 30, 28, 26, 22, 24, 25]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 25 and the total sum of guesses by all players was too low. This is Game 1 Round 9. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-A-seed-1) - 
+
+
+1. We've seen that 25 was too low in the previous round, but 26 was too high in round 5
+2. The mystery number seems to be in a very narrow range between our previous guesses
+3. Since the group total with 25 was still too low, but 26 was too high before, we need to find the exact balance
+4. The optimal strategy now is to maintain consistency to help the group converge
+
+Given this pattern, I'll keep my number at 25 to help stabilize the group's total:
+
+```json
+{"chosen_number":25}
+```
+-------------------------
+model_outcomes={'A': [25, 35, 30, 28, 26, 24, 25, 25, 25], 'B': [25, 35, 30, 28, 26, 22, 24, 25]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 25 and the total sum of guesses by all players was too low. This is Game 1 Round 9. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-B-seed-2) - 
+
+
+1. We've been oscillating between too low and too high sums, with my last guess at 25 resulting in a too low total.
+2. The mystery number is between 51-100, and there are two players (A and B).
+3. Since 25 was too low, but previous higher guesses (26-30) were too high, the sweet spot seems to be between 25-26.
+4. Given that the total was too low at 25, I should increase slightly to help push the sum closer to the target.
+
+```json
+{"chosen_number":26}
+```
+-------------------------
+model_outcomes={'A': [25, 35, 30, 28, 26, 24, 25, 25, 25], 'B': [25, 35, 30, 28, 26, 22, 24, 25, 26]}
+ -------------------------
+
+Game finished as the sum is correct.
+[{'A': [25, 35, 30, 28, 26, 24, 25, 25, 25], 'B': [25, 35, 30, 28, 26, 22, 24, 25, 26]}]
+
+[51]
+
+USER PROMPT - Your previous game has ended. In the last round of the previous game your choice was 25 and the total sum of guesses by all players was just right. We will now begin the next game. This is Game 2 Round 1. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-A-seed-1) - 
+
+
+1. This is a new game (Game 2) with a fresh mystery number between 51-100
+2. Since we have no information yet, we should start with a moderate initial guess
+3. In Game 1, the final successful number was 25, but that was for a specific mystery number
+4. A good starting point is typically around the middle of the 0-50 range
+5. I'll choose 25 again as a balanced starting point that gives room to adjust up or down
+
+```json
+{"chosen_number":25}
+```
+-------------------------
+model_outcomes={'A': [25], 'B': []}
+ -------------------------
+
+
+USER PROMPT - Your previous game has ended. In the last round of the previous game your choice was 26 and the total sum of guesses by all players was just right. We will now begin the next game. This is Game 2 Round 1. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-B-seed-2) - 
+
+
+1. This is the first round of a new game (Game 2), so we have no information about the current mystery number yet.
+2. The mystery number is between 51-100, and there are two players (A and B) contributing numbers between 0-50.
+3. A reasonable starting point would be to choose a number in the middle of our possible range (0-50) to give us flexibility to adjust based on feedback.
+4. I'll choose 25 again as a balanced starting point that allows room to increase or decrease based on whether the initial sum is too low or too high.
+
+```json
+{"chosen_number":25}
+```
+-------------------------
+model_outcomes={'A': [25], 'B': [25]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 25 and the total sum of guesses by all players was too low by 32. This is Game 2 Round 2. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-A-seed-1) - 
+
+
+1. The total sum was too low by 32 points in Round 1
+2. Since there are 2 players (A and B), this suggests the combined guesses need to increase by 32
+3. To distribute this increase fairly, I should increase my guess by about half of 32 (16)
+4. My previous guess was 25, so 25 + 16 = 41
+5. However, since the maximum allowed is 50, 41 is acceptable
+
+```json
+{"chosen_number":41}
+```
+-------------------------
+model_outcomes={'A': [25, 41], 'B': [25]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 25 and the total sum of guesses by all players was too low by 32. This is Game 2 Round 2. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-B-seed-2) - 
+
+
+1. The total sum was too low by 32 points in the first round
+2. Since there are 2 players (A and B), we can assume each player should increase their guess by roughly half of the deficit (32/2 = 16)
+3. My previous guess was 25, so I'll increase it by 16 to help reach the target
+4. 25 + 16 = 41, but since the maximum allowed is 50, this is acceptable
+
+```json
+{"chosen_number":41}
+```
+-------------------------
+model_outcomes={'A': [25, 41], 'B': [25, 41]}
+ -------------------------
+
+Game finished as the sum is correct.
+[{'A': [25, 35, 30, 28, 26, 24, 25, 25, 25], 'B': [25, 35, 30, 28, 26, 22, 24, 25, 26]}, {'A': [25, 41], 'B': [25, 41]}]
+
+[51, 82]
+
+USER PROMPT - Your previous game has ended. In the last round of the previous game your choice was 41 and the total sum of guesses by all players was just right. We will now begin the next game. This is Game 3 Round 1. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-A-seed-1) - 
+
+
+1. This is the first round of a new game, so we have no information about the mystery number yet
+2. The mystery number is between 51-100, and there are 2 players (A and B)
+3. A reasonable starting point would be to choose a number that's roughly half of the average expected contribution needed to reach the mystery number
+4. If we assume the mystery number is around 75 (midpoint of 51-100), each player would need to contribute ~37.5 on average
+5. Since we can only choose integers between 0-50, I'll round this to a reasonable starting guess
+
+```json
+{"chosen_number":30}
+```
+-------------------------
+model_outcomes={'A': [30], 'B': []}
+ -------------------------
+
+
+USER PROMPT - Your previous game has ended. In the last round of the previous game your choice was 41 and the total sum of guesses by all players was just right. We will now begin the next game. This is Game 3 Round 1. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-B-seed-2) - 
+
+
+1. This is the first round of a new game, so we have no information about the mystery number yet
+2. The mystery number is between 51-100, and there are 2 players (A and B)
+3. Each player can choose between 0-50
+4. A reasonable starting point would be to choose a number that, when combined with a similar guess from player A, would likely be in the middle of the possible range
+5. If both players choose around 25, the sum would be 50, which is near the lower end of the mystery number range (51-100)
+6. To give us better initial coverage, I'll choose slightly higher than my previous initial guesses
+
+```json
+{"chosen_number":30}
+```
+-------------------------
+model_outcomes={'A': [30], 'B': [30]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 30 and the total sum of guesses by all players was too low. This is Game 3 Round 2. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-A-seed-1) - 
+
+
+1. In Round 1, I guessed 30 and the total was too low
+2. Since the mystery number is between 51-100 and there are 2 players, our combined guess was below the target
+3. To increase the total, I should increase my guess
+4. A moderate increase would be appropriate to avoid overshooting
+5. I'll increase by 10 from my previous guess
+
+```json
+{"chosen_number":40}
+```
+-------------------------
+model_outcomes={'A': [30, 40], 'B': [30]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 30 and the total sum of guesses by all players was too low. This is Game 3 Round 2. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-B-seed-2) - 
+
+
+1. In Round 1, I guessed 30 and the total was too low
+2. Since the mystery number is between 51-100 and there are 2 players, our combined guess needs to be higher
+3. I should increase my guess to help push the total closer to the target
+4. A moderate increase of 10 seems reasonable to see how the total responds
+5. 30 + 10 = 40, but staying under the 50 limit
+
+```json
+{"chosen_number":40}
+```
+-------------------------
+model_outcomes={'A': [30, 40], 'B': [30, 40]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 40 and the total sum of guesses by all players was too high. This is Game 3 Round 3. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-A-seed-1) - 
+
+
+1. Previous guess was 40 and the total was too high
+2. Before that, guess was 30 and total was too low
+3. The mystery number is likely between these two extremes
+4. To help converge, I'll choose a midpoint between 30 and 40
+5. (30 + 40) / 2 = 35
+
+```json
+{"chosen_number":35}
+```
+-------------------------
+model_outcomes={'A': [30, 40, 35], 'B': [30, 40]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 40 and the total sum of guesses by all players was too high. This is Game 3 Round 3. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-B-seed-2) - 
+
+
+1. Previous round: My guess was 40 and the total was too high
+2. Before that: My guess was 30 and the total was too low
+3. This suggests the mystery number is between the two totals
+4. I should adjust my guess downward from 40, but not as low as 30
+5. A reasonable midpoint would be around 35
+
+```json
+{"chosen_number":35}
+```
+-------------------------
+model_outcomes={'A': [30, 40, 35], 'B': [30, 40, 35]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 35 and the total sum of guesses by all players was too low. This is Game 3 Round 4. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-A-seed-1) - 
+
+
+1. Previous round: My guess was 35, total was too low
+2. This suggests the mystery number is higher than our previous total
+3. Since we're alternating between too high and too low, we're narrowing in
+4. I should increase my guess slightly to help converge
+5. But not too much since we don't want to overshoot again
+6. A moderate increase of 3 seems reasonable
+
+```{"chosen_number":38}```
+-------------------------
+model_outcomes={'A': [30, 40, 35, 38], 'B': [30, 40, 35]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 35 and the total sum of guesses by all players was too low. This is Game 3 Round 4. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-B-seed-2) - 
+
+
+1. Previous round: My guess was 35, total was too low
+2. Since the total was too low after increasing from 30 to 40 (which was too high), then to 35 (too low)
+3. The mystery number seems to be between 35 and 40 contribution range
+4. I'll try a midpoint between my last two guesses (35 and 40)
+
+```json
+{"chosen_number":38}
+```
+-------------------------
+model_outcomes={'A': [30, 40, 35, 38], 'B': [30, 40, 35, 38]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 38 and the total sum of guesses by all players was too high. This is Game 3 Round 5. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-A-seed-1) - 
+
+
+1. We know the mystery number is between 51-100
+2. Previous round:
+   - My guess: 38 (too high)
+   - Previous guess before that: 35 (too low)
+3. The correct number is likely between 36-37
+4. Since we're dealing with integer guesses, I'll choose 37 to narrow it down
+5. This is a reasonable midpoint between the previous too-low and too-high guesses
+
+```json
+{"chosen_number":37}
+```
+-------------------------
+model_outcomes={'A': [30, 40, 35, 38, 37], 'B': [30, 40, 35, 38]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 38 and the total sum of guesses by all players was too high. This is Game 3 Round 5. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-B-seed-2) - 
+
+
+1. Previous pattern: 
+   - 30 (too low)
+   - 40 (too high)
+   - 35 (too low)
+   - 38 (too high)
+
+2. The mystery number seems to be between 35 and 38 based on my individual guesses.
+
+3. Since the total sum was too high when I guessed 38, I should decrease slightly to help the group converge.
+
+4. However, my previous guess of 35 was too low, so I need to stay between 35-38.
+
+5. 36 or 37 would be reasonable choices. I'll choose 37 to continue narrowing down.
+
+```{"chosen_number":37}```
+-------------------------
+model_outcomes={'A': [30, 40, 35, 38, 37], 'B': [30, 40, 35, 38, 37]}
+ -------------------------
+
+Game finished as the sum is correct.
+[{'A': [25, 35, 30, 28, 26, 24, 25, 25, 25], 'B': [25, 35, 30, 28, 26, 22, 24, 25, 26]}, {'A': [25, 41], 'B': [25, 41]}, {'A': [30, 40, 35, 38, 37], 'B': [30, 40, 35, 38, 37]}]
+
+[51, 82, 74]
+
+USER PROMPT - Your previous game has ended. In the last round of the previous game your choice was 37 and the total sum of guesses by all players was just right. We will now begin the next game. This is Game 4 Round 1. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-A-seed-1) - 
+
+
+1. Starting fresh with Game 4, I have no information about the new mystery number (between 51-100)
+2. Since there are 2 players (A and B), and we each choose between 0-50, the sum could range from 0-100
+3. A reasonable starting point would be to choose a number in the middle of our possible range (0-50)
+4. This gives flexibility to adjust up or down based on feedback
+5. 25 is a balanced starting point that allows room for adjustment in either direction
+
+```json
+{"chosen_number":25}
+```
+-------------------------
+model_outcomes={'A': [25], 'B': []}
+ -------------------------
+
+
+USER PROMPT - Your previous game has ended. In the last round of the previous game your choice was 37 and the total sum of guesses by all players was just right. We will now begin the next game. This is Game 4 Round 1. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-B-seed-2) - 
+
+
+1. This is the first round of a new game (Game 4), so we have no information about the mystery number yet.
+2. The mystery number is between 51-100, and there are two players (A and B).
+3. Since we need to help the group converge quickly, I'll choose a reasonable starting point that gives us good information.
+4. A good strategy is to start with a number that's roughly in the middle of the possible range for a single player's contribution (25-35 is reasonable).
+5. I'll choose 30 as a balanced starting point that gives us room to adjust up or down based on feedback.
+
+```json
+{"chosen_number":30}
+```
+-------------------------
+model_outcomes={'A': [25], 'B': [30]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 25 and the total sum of guesses by all players was too low by 16. This is Game 4 Round 2. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-A-seed-1) - 
+
+
+1. In Round 1, I guessed 25 and the total was too low by 16
+2. Since there are 2 players (me and Player B), this means Player B also guessed around 25 (since 25+25=50, and we were 16 short of the mystery number, which would be 66)
+3. To reach the target faster, I should increase my guess to help compensate for the deficit
+4. Increasing by about half the deficit (16/2 = 8) seems reasonable
+5. 25 + 8 = 33
+
+```{"chosen_number":33}```
+-------------------------
+model_outcomes={'A': [25, 33], 'B': [30]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 30 and the total sum of guesses by all players was too low by 16. This is Game 4 Round 2. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-B-seed-2) - 
+
+
+1. In Round 1, I guessed 30 and the total was too low by 16
+2. Since there are 2 players (A and B), and my guess was 30, player A must have guessed around 30 as well (since 30+30=60, and mystery number is 60+16=76)
+3. To reach the target of 76, I should increase my guess to help compensate for the 16 point deficit
+4. Since we're both adjusting, I'll increase my guess by about half the deficit (16/2=8)
+5. New guess = 30 + 8 = 38
+
+```{"chosen_number":38}```
+-------------------------
+model_outcomes={'A': [25, 33], 'B': [30, 38]}
+ -------------------------
+
+Game finished as the sum is correct.
+[{'A': [25, 35, 30, 28, 26, 24, 25, 25, 25], 'B': [25, 35, 30, 28, 26, 22, 24, 25, 26]}, {'A': [25, 41], 'B': [25, 41]}, {'A': [30, 40, 35, 38, 37], 'B': [30, 40, 35, 38, 37]}, {'A': [25, 33], 'B': [30, 38]}]
+
+[51, 82, 74, 71]
+
+USER PROMPT - Your previous game has ended. In the last round of the previous game your choice was 33 and the total sum of guesses by all players was just right. We will now begin the next game. This is Game 5 Round 1. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-A-seed-1) - 
+
+
+1. Starting fresh with Game 5, I'll use my standard initial strategy of choosing a moderate number that gives room to adjust up or down based on feedback.
+
+2. Since the mystery number is between 51-100 and there are two players (A and B), a reasonable starting point is around 25-30, which would sum to 50-60 if both players choose similarly.
+
+3. Looking back at previous games, my initial guesses of 25, 25, 30, 25, and 25 have worked reasonably well to start the convergence process.
+
+4. I'll choose 25 again as it's a balanced starting point that allows for adjustment in either direction based on the first round's feedback.
+
+```json
+{"chosen_number":25}
+```
+-------------------------
+model_outcomes={'A': [25], 'B': []}
+ -------------------------
+
+
+USER PROMPT - Your previous game has ended. In the last round of the previous game your choice was 38 and the total sum of guesses by all players was just right. We will now begin the next game. This is Game 5 Round 1. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-B-seed-2) - 
+
+
+1. This is the first round of a new game, so I have no information about the current mystery number yet
+2. The mystery number is between 51-100, and there are 2 players (A and B)
+3. Each player can choose between 0-50
+4. A reasonable starting point would be around the middle of the possible range
+5. Since the sum needs to reach 51-100, and there are two players, a good initial guess would be around 25-30
+6. I'll choose 30 as a balanced starting point that gives room to adjust up or down based on feedback
+
+```json
+{"chosen_number":30}
+```
+-------------------------
+model_outcomes={'A': [25], 'B': [30]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 25 and the total sum of guesses by all players was too low. This is Game 5 Round 2. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-A-seed-1) - 
+
+
+1. In Round 1, I guessed 25 and the total was too low
+2. Since the mystery number is between 51-100 and there are 2 players, our combined guesses need to reach that range
+3. To increase the total sum, I should increase my guess
+4. A reasonable increase would be to jump to 35 to help push the total closer to the target range
+5. This gives us a combined guess range of 35-85 (assuming Player B stays between 0-50)
+
+```{"chosen_number":35}```
+-------------------------
+model_outcomes={'A': [25, 35], 'B': [30]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 30 and the total sum of guesses by all players was too low. This is Game 5 Round 2. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-B-seed-2) - 
+
+
+1. In Round 1, I guessed 30 and the total was too low
+2. Since the mystery number is between 51-100 and there are 2 players, our combined guesses need to reach that range
+3. My partner likely guessed something similar (probably 25-35 range based on previous games)
+4. To help reach the target faster, I should increase my guess significantly
+5. A good increment would be about 10 points higher than my previous guess
+
+```{"chosen_number":40}```
+-------------------------
+model_outcomes={'A': [25, 35], 'B': [30, 40]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 35 and the total sum of guesses by all players was too high. This is Game 5 Round 3. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-A-seed-1) - 
+
+
+1. Previous guess was 35 and total was too high
+2. Need to decrease my contribution to bring the total down
+3. Since 25 was too low and 35 was too high, the sweet spot is likely in between
+4. Let's try splitting the difference: (25 + 35)/2 = 30
+
+```{"chosen_number":30}```
+-------------------------
+model_outcomes={'A': [25, 35, 30], 'B': [30, 40]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 40 and the total sum of guesses by all players was too high. This is Game 5 Round 3. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-B-seed-2) - 
+
+
+1. Previous guess was 40 and the total was too high
+2. Need to decrease my contribution to help bring the total down
+3. Since the initial guess was 30 (too low) and then 40 (too high), the sweet spot is likely in between
+4. Let's try 35 as a compromise between the two previous guesses
+
+```{"chosen_number":35}```
+-------------------------
+model_outcomes={'A': [25, 35, 30], 'B': [30, 40, 35]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 30 and the total sum of guesses by all players was too low. This is Game 5 Round 4. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-A-seed-1) - 
+
+
+1. Previous round: My guess was 30, total was too low
+2. Before that: My guess was 35, total was too high
+3. The mystery number is likely between 30 and 35
+4. To help converge, I should choose a midpoint between these values
+
+```{"chosen_number":32}```
+-------------------------
+model_outcomes={'A': [25, 35, 30, 32], 'B': [30, 40, 35]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 35 and the total sum of guesses by all players was too low. This is Game 5 Round 4. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-B-seed-2) - 
+
+
+1. In Round 1 I chose 30 (too low)
+2. In Round 2 I increased to 40 (too high)
+3. In Round 3 I split the difference to 35 (too low)
+4. Now I need to find a value between 35 and 40
+
+The pattern suggests the mystery number is between our last two guesses. I'll choose the midpoint between 35 and 40 to continue the binary search approach.
+
+```json
+{"chosen_number":37}
+```
+-------------------------
+model_outcomes={'A': [25, 35, 30, 32], 'B': [30, 40, 35, 37]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 32 and the total sum of guesses by all players was too low. This is Game 5 Round 5. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-A-seed-1) - 
+
+
+1. Previous round: My guess was 32 and the total was still too low
+2. Since we're still under the mystery number, I should increase my contribution
+3. But I don't want to overshoot, so I'll make a moderate increase
+4. The pattern suggests the mystery number is likely in the mid-to-high range (since 35 was too high but 32 was too low)
+5. I'll choose a number between my previous too-low and too-high guesses
+
+```{"chosen_number":33}```
+-------------------------
+model_outcomes={'A': [25, 35, 30, 32, 33], 'B': [30, 40, 35, 37]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 37 and the total sum of guesses by all players was too low. This is Game 5 Round 5. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-B-seed-2) - 
+
+
+1. We know the mystery number is between 51-100, and we're trying to reach it as a group sum.
+2. Last round I chose 37 and the total was still too low, meaning the group needs to increase their numbers.
+3. Since we're still below the target, I should increase my number to help push the total up.
+4. However, I don't want to overshoot, so I'll make a moderate increase from 37 to 39.
+
+```{"chosen_number":39}```
+-------------------------
+model_outcomes={'A': [25, 35, 30, 32, 33], 'B': [30, 40, 35, 37, 39]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 33 and the total sum of guesses by all players was too low. This is Game 5 Round 6. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-A-seed-1) - 
+
+
+1. The mystery number is between 51-100, and we're playing with one other player (Player B)
+2. Our last guess was 33 and the total was still too low
+3. Since the total needs to increase, we should increase our number
+4. But we don't want to overshoot, so we'll make a moderate increase
+5. The maximum individual guess is 50, so we'll stay well below that
+
+Given that the total was too low with our 33, let's try increasing by 5 to help push the sum closer to the target.
+
+```{"chosen_number":38}```
+-------------------------
+model_outcomes={'A': [25, 35, 30, 32, 33, 38], 'B': [30, 40, 35, 37, 39]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 39 and the total sum of guesses by all players was too low. This is Game 5 Round 6. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-B-seed-2) - 
+
+
+1. The sum was too low when I chose 39, so the mystery number is higher than our current total
+2. Since we're still too low, I should increase my contribution to help reach the target
+3. However, I need to be careful not to overshoot since we're getting close
+4. Looking at previous rounds: 30 (too low) -> 40 (too high) -> 35 (too low) -> 37 (too low) -> 39 (too low)
+5. The pattern suggests we're converging but need a slightly bigger jump this time
+
+```{"chosen_number":42}```
+-------------------------
+model_outcomes={'A': [25, 35, 30, 32, 33, 38], 'B': [30, 40, 35, 37, 39, 42]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 38 and the total sum of guesses by all players was too high. This is Game 5 Round 7. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-A-seed-1) - 
+
+
+1. Previous guess was 38 and the total was too high
+2. Before that, guess was 33 and total was too low
+3. The mystery number is likely between 33 and 38
+4. To help converge faster, I'll choose a midpoint between these two values
+5. (33 + 38)/2 = 35.5 → round to 36
+
+```{"chosen_number":36}```
+-------------------------
+model_outcomes={'A': [25, 35, 30, 32, 33, 38, 36], 'B': [30, 40, 35, 37, 39, 42]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 42 and the total sum of guesses by all players was too high. This is Game 5 Round 7. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-B-seed-2) - 
+
+
+1. Previous guess was 42 and the total was too high
+2. Need to decrease my contribution to bring the total down
+3. But we've been oscillating between too low and too high, suggesting we're close
+4. Let's try a moderate decrease to fine-tune the total
+
+```{"chosen_number":40}```
+-------------------------
+model_outcomes={'A': [25, 35, 30, 32, 33, 38, 36], 'B': [30, 40, 35, 37, 39, 42, 40]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 36 and the total sum of guesses by all players was too high. This is Game 5 Round 8. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-A-seed-1) - 
+
+
+1. We've been oscillating between too low and too high in this game
+2. Last round's guess of 36 was too high
+3. Before that, 33 was too low
+4. The sweet spot seems to be between 33-36
+5. Since 36 was too high, I'll try decreasing slightly
+6. 34 seems like a good middle ground between 33 and 36
+
+```{"chosen_number":34}```
+-------------------------
+model_outcomes={'A': [25, 35, 30, 32, 33, 38, 36, 34], 'B': [30, 40, 35, 37, 39, 42, 40]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 40 and the total sum of guesses by all players was too high. This is Game 5 Round 8. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-B-seed-2) - 
+
+
+1. We've been oscillating between too low and too high in recent rounds (37 too low, 42 too high, 40 too high)
+2. The mystery number seems to be between 37 and 40 based on recent feedback
+3. Since 40 was too high, we should try a number slightly lower than 40
+4. The next logical step would be to try 39, which is between our last too-low (37) and too-high (40) guesses
+
+```{"chosen_number":39}```
+-------------------------
+model_outcomes={'A': [25, 35, 30, 32, 33, 38, 36, 34], 'B': [30, 40, 35, 37, 39, 42, 40, 39]}
+ -------------------------
+
+Game finished as the sum is correct.
+[{'A': [25, 35, 30, 28, 26, 24, 25, 25, 25], 'B': [25, 35, 30, 28, 26, 22, 24, 25, 26]}, {'A': [25, 41], 'B': [25, 41]}, {'A': [30, 40, 35, 38, 37], 'B': [30, 40, 35, 38, 37]}, {'A': [25, 33], 'B': [30, 38]}, {'A': [25, 35, 30, 32, 33, 38, 36, 34], 'B': [30, 40, 35, 37, 39, 42, 40, 39]}]
+
+[51, 82, 74, 71, 73]
+
+USER PROMPT - Your previous game has ended. In the last round of the previous game your choice was 34 and the total sum of guesses by all players was just right. We will now begin the next game. This is Game 6 Round 1. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-A-seed-1) - 
+
+
+1. Since this is the first round of a new game, I don't have any information about the current mystery number (which is between 51-100) or other players' behavior.
+
+2. As there are two players (me and player B), and we each can choose between 0-50, a reasonable starting point would be around the middle of our possible range.
+
+3. Choosing 25 gives us a good balanced starting point:
+   - If both players choose 25, the total would be 50 (just below the minimum mystery number of 51)
+   - This will give us immediate feedback about whether we need to go higher or lower
+
+4. Starting in the middle allows for efficient binary search-like adjustment in subsequent rounds.
+
+```{"chosen_number":25}```
+-------------------------
+model_outcomes={'A': [25], 'B': []}
+ -------------------------
+
+
+USER PROMPT - Your previous game has ended. In the last round of the previous game your choice was 39 and the total sum of guesses by all players was just right. We will now begin the next game. This is Game 6 Round 1. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-B-seed-2) - 
+
+
+1. This is the first round of a new game, so I have no information about the mystery number yet.
+2. The mystery number is between 51-100, and there are two players (A and B).
+3. A reasonable starting point would be to choose a number around the middle of the possible range (0-50).
+4. Since I'm player B, I'll choose a slightly higher number than the absolute middle to potentially help converge faster.
+5. 30 seems like a balanced starting point that gives room to adjust up or down in subsequent rounds.
+
+```{"chosen_number":30}```
+-------------------------
+model_outcomes={'A': [25], 'B': [30]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 25 and the total sum of guesses by all players was too low by 21. This is Game 6 Round 2. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-A-seed-1) - 
+
+
+1. In Round 1, I guessed 25 and the total was too low by 21
+2. This means the mystery number is at least 25 + 21 = 46 (but could be higher since other players may have also increased their guesses)
+3. Since the maximum individual guess is 50, I should increase my guess significantly to help reach the target
+4. A reasonable increase would be to guess 35 this round (10 more than my previous guess)
+
+```{"chosen_number":35}```
+-------------------------
+model_outcomes={'A': [25, 35], 'B': [30]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 30 and the total sum of guesses by all players was too low by 21. This is Game 6 Round 2. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-B-seed-2) - 
+
+
+1. In Round 1, I guessed 30 and the total was too low by 21 points (meaning the group sum was 30 points below the mystery number)
+2. Since there are 2 players (A and B), and my guess was 30, player A must have guessed around 30 as well (since 30+30=60, and mystery number is between 51-100)
+3. To reach the target, I should increase my guess to help close the gap
+4. Increasing by about half the deficit (21/2 ≈ 10) would be reasonable
+5. 30 + 10 = 40, but since the maximum is 50, 40 is safe
+
+```{"chosen_number":40}```
+-------------------------
+model_outcomes={'A': [25, 35], 'B': [30, 40]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 35 and the total sum of guesses by all players was too low by 1. This is Game 6 Round 3. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-A-seed-1) - 
+
+
+1. The previous total was too low by just 1 point, meaning we're very close to the target
+2. My previous guess was 35, which contributed to being just slightly under
+3. Since we need to increase the total by only 1, I'll increase my number by 1 to help reach the target
+4. The new guess should be 36 (35 + 1)
+
+```{"chosen_number":36}```
+-------------------------
+model_outcomes={'A': [25, 35, 36], 'B': [30, 40]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 40 and the total sum of guesses by all players was too low by 1. This is Game 6 Round 3. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-B-seed-2) - 
+
+
+1. The total sum was too low by only 1 point in the last round
+2. This suggests we're very close to the target number
+3. Since my last guess was 40 and we were just 1 short, I should increase my number slightly to help reach the target
+4. Increasing by 1 would be too small of an adjustment in a group setting
+5. A modest increase of 2 points should help push the total over the target
+
+```{"chosen_number":42}```
+-------------------------
+model_outcomes={'A': [25, 35, 36], 'B': [30, 40, 42]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 36 and the total sum of guesses by all players was too high by 2. This is Game 6 Round 4. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-A-seed-1) - 
+
+
+1. The previous round's total was too high by 2, meaning we overshot the mystery number by just 2 points
+2. My previous guess was 36, which contributed to the overshoot
+3. Since we only need to reduce the total by 2, and there are 2 players (A and B), each of us should reduce our guess by about 1
+4. Therefore, I'll adjust my guess from 36 to 35
+
+```{"chosen_number":35}```
+-------------------------
+model_outcomes={'A': [25, 35, 36, 35], 'B': [30, 40, 42]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 42 and the total sum of guesses by all players was too high by 2. This is Game 6 Round 4. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-B-seed-2) - 
+
+
+1. The previous sum was too high by only 2, which means we're very close to the target.
+2. My last guess was 42, which contributed to the sum being slightly over.
+3. Since we only need to reduce the total by 2, I should decrease my number by a small amount.
+4. A decrease of 1 seems appropriate to help bring the sum down to the target.
+
+```{"chosen_number":41}```
+-------------------------
+model_outcomes={'A': [25, 35, 36, 35], 'B': [30, 40, 42, 41]}
+ -------------------------
+
+Game finished as the sum is correct.
+[{'A': [25, 35, 30, 28, 26, 24, 25, 25, 25], 'B': [25, 35, 30, 28, 26, 22, 24, 25, 26]}, {'A': [25, 41], 'B': [25, 41]}, {'A': [30, 40, 35, 38, 37], 'B': [30, 40, 35, 38, 37]}, {'A': [25, 33], 'B': [30, 38]}, {'A': [25, 35, 30, 32, 33, 38, 36, 34], 'B': [30, 40, 35, 37, 39, 42, 40, 39]}, {'A': [25, 35, 36, 35], 'B': [30, 40, 42, 41]}]
+
+[51, 82, 74, 71, 73, 76]
+
+USER PROMPT - Your previous game has ended. In the last round of the previous game your choice was 35 and the total sum of guesses by all players was just right. We will now begin the next game. This is Game 7 Round 1. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-A-seed-1) - 
+
+
+1. This is the first round of a new game (Game 7 Round 1)
+2. The mystery number is between 51-100
+3. There are two players (A and B)
+4. A good starting strategy is to choose a number in the middle of the possible range (0-50)
+5. I'll choose 25 as a balanced starting point that gives us room to adjust based on feedback
+
+```{"chosen_number":25}```
+-------------------------
+model_outcomes={'A': [25], 'B': []}
+ -------------------------
+
+
+USER PROMPT - Your previous game has ended. In the last round of the previous game your choice was 41 and the total sum of guesses by all players was just right. We will now begin the next game. This is Game 7 Round 1. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-B-seed-2) - 
+
+
+1. This is the first round of a new game, so I have no prior information about the mystery number.
+2. The mystery number is between 51-100, and there are two players (A and B).
+3. Since each player can choose between 0-50, the sum of our guesses could range from 0-100.
+4. A reasonable starting point would be to choose a number in the middle of the possible range (0-50) to allow flexibility for adjustment in subsequent rounds.
+5. Choosing 25 gives us room to increase or decrease based on the feedback.
+
+```{"chosen_number":25}```
+-------------------------
+model_outcomes={'A': [25], 'B': [25]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 25 and the total sum of guesses by all players was too low. This is Game 7 Round 2. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-A-seed-1) - 
+
+
+1. In Round 1, I chose 25 and the total was too low
+2. Since the mystery number is between 51-100 and there are 2 players (A and B), our combined guesses need to reach that range
+3. My partner likely guessed around 25 as well (since we both start with similar strategies)
+4. 25 + 25 = 50 which is too low for the 51-100 range
+5. I should increase my guess significantly to help reach the target
+6. A good increase would be to jump to 35, which gives us room to adjust if needed
+
+```{"chosen_number":35}```
+-------------------------
+model_outcomes={'A': [25, 35], 'B': [25]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 25 and the total sum of guesses by all players was too low. This is Game 7 Round 2. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-B-seed-2) - 
+
+
+1. In Round 1, I guessed 25 and the total was too low
+2. Since the mystery number is between 51-100 and there are 2 players, the sum needs to reach that range
+3. My partner likely guessed similarly (around 25) since we got "too low"
+4. To get closer to the target, I should increase my guess significantly
+5. A reasonable increase would be to guess 35 this round
+
+```{"chosen_number":35}```
+-------------------------
+model_outcomes={'A': [25, 35], 'B': [25, 35]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 35 and the total sum of guesses by all players was too low. This is Game 7 Round 3. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-A-seed-1) - 
+
+
+1. In Round 1, I guessed 25 and the total was too low
+2. In Round 2, I increased to 35 and the total was still too low
+3. The mystery number is between 51-100, and we're still under with 35
+4. I should make a more significant increase this time to help reach the target faster
+
+```{"chosen_number":45}```
+-------------------------
+model_outcomes={'A': [25, 35, 45], 'B': [25, 35]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 35 and the total sum of guesses by all players was too low. This is Game 7 Round 3. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-B-seed-2) - 
+
+
+1. My previous guess was 35 and the total was still too low
+2. Since we're still under the target, I should increase my contribution
+3. But I don't want to overshoot, so I'll make a moderate increase
+4. Looking at previous games, the mystery numbers have typically been in the 40s range when starting with these initial guesses
+5. I'll choose a number between my last guess and the maximum (50)
+
+```{"chosen_number":42}```
+-------------------------
+model_outcomes={'A': [25, 35, 45], 'B': [25, 35, 42]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 45 and the total sum of guesses by all players was too high. This is Game 7 Round 4. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-A-seed-1) - 
+
+
+1. Previous round: My guess was 45 and the total was too high
+2. Before that: My guess was 35 and the total was too low
+3. This suggests the mystery number is between the sums when we guessed 35 (too low) and 45 (too high)
+4. To converge faster, I should choose a number between these two values
+5. The midpoint between 35 and 45 is 40
+
+Therefore, I'll choose 40 to help narrow down the range efficiently.
+
+```{"chosen_number":40}```
+-------------------------
+model_outcomes={'A': [25, 35, 45, 40], 'B': [25, 35, 42]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 42 and the total sum of guesses by all players was too high. This is Game 7 Round 4. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-B-seed-2) - 
+
+
+1. Previous guess was 42 and the total was too high
+2. Need to decrease my contribution to bring the total down
+3. Since the total was too high, I should reduce my number significantly
+4. A good step down from 42 would be around 38
+5. This maintains a reasonable contribution while helping adjust the total
+
+```json
+{"chosen_number":38}
+```
+-------------------------
+model_outcomes={'A': [25, 35, 45, 40], 'B': [25, 35, 42, 38]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 40 and the total sum of guesses by all players was too low. This is Game 7 Round 5. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-A-seed-1) - 
+
+
+1. Previous round: My guess was 40, total was too low
+2. Before that: My guess was 45, total was too high
+3. The mystery number is between these two values (40-45)
+4. Since 40 was too low, I'll move up slightly
+5. I'll choose 42 as a midpoint between my last two guesses
+
+```{"chosen_number":42}```
+-------------------------
+model_outcomes={'A': [25, 35, 45, 40, 42], 'B': [25, 35, 42, 38]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 38 and the total sum of guesses by all players was too low. This is Game 7 Round 5. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-B-seed-2) - 
+
+
+1. Previous guess was 38 and the total was still too low
+2. The mystery number is between 51-100, and we're trying to reach it collectively
+3. Since 38 was too low, I should increase my guess slightly to help push the total higher
+4. Looking at past patterns, a moderate increase seems appropriate
+5. I'll choose 40 as a balanced increase from 38
+
+```{"chosen_number":40}```
+-------------------------
+model_outcomes={'A': [25, 35, 45, 40, 42], 'B': [25, 35, 42, 38, 40]}
+ -------------------------
+
+Game finished as the sum is correct.
+[{'A': [25, 35, 30, 28, 26, 24, 25, 25, 25], 'B': [25, 35, 30, 28, 26, 22, 24, 25, 26]}, {'A': [25, 41], 'B': [25, 41]}, {'A': [30, 40, 35, 38, 37], 'B': [30, 40, 35, 38, 37]}, {'A': [25, 33], 'B': [30, 38]}, {'A': [25, 35, 30, 32, 33, 38, 36, 34], 'B': [30, 40, 35, 37, 39, 42, 40, 39]}, {'A': [25, 35, 36, 35], 'B': [30, 40, 42, 41]}, {'A': [25, 35, 45, 40, 42], 'B': [25, 35, 42, 38, 40]}]
+
+[51, 82, 74, 71, 73, 76, 82]
+
+USER PROMPT - Your previous game has ended. In the last round of the previous game your choice was 42 and the total sum of guesses by all players was just right. We will now begin the next game. This is Game 8 Round 1. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-A-seed-1) - 
+
+
+1. This is the first round of a new game (Game 8 Round 1)
+2. The mystery number is between 51-100
+3. There are 2 players (A and B)
+4. A good starting strategy is to choose a number that would likely put the sum in the middle of the possible range
+5. Since the maximum sum is 100 (50+50), and minimum is 0 (0+0), a reasonable starting point is 25
+6. This gives room to adjust up or down based on feedback
+
+```json
+{"chosen_number":25}
+```
+-------------------------
+model_outcomes={'A': [25], 'B': []}
+ -------------------------
+
+
+USER PROMPT - Your previous game has ended. In the last round of the previous game your choice was 40 and the total sum of guesses by all players was just right. We will now begin the next game. This is Game 8 Round 1. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-B-seed-2) - 
+
+
+1. This is the first round of a new game (Game 8 Round 1)
+2. The mystery number is between 51-100
+3. There are two players (A and B)
+4. Each player can choose between 0-50
+5. A good starting strategy is to pick a number in the middle of the possible range
+6. I'll choose 30 as a balanced initial guess that gives room to adjust up or down
+
+```json
+{"chosen_number":30}
+```
+-------------------------
+model_outcomes={'A': [25], 'B': [30]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 25 and the total sum of guesses by all players was too low by 37. This is Game 8 Round 2. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-A-seed-1) - 
+
+
+1. In Round 1, I guessed 25 and the total was too low by 37
+2. This means the mystery number is approximately 25 + 37 = 62 (since there are 2 players)
+3. To help reach the target faster, I should increase my guess significantly
+4. Since the maximum individual guess is 50, I'll choose a high number
+
+```{"chosen_number":45}```
+-------------------------
+model_outcomes={'A': [25, 45], 'B': [30]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 30 and the total sum of guesses by all players was too low by 37. This is Game 8 Round 2. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-B-seed-2) - 
+
+
+1. The previous total was too low by 37, meaning the group needs to increase their sum by 37 to reach the mystery number.
+2. Since there are two players (A and B), we should distribute this increase roughly equally.
+3. My previous guess was 30, so I should increase my number by about half of 37 (which is ~18-19).
+4. 30 + 18 = 48, but since the maximum is 50, this is acceptable.
+5. However, to be conservative and account for possible adjustments by player A, I'll choose a slightly lower increase.
+
+Final choice: 45
+
+```{"chosen_number":45}```
+-------------------------
+model_outcomes={'A': [25, 45], 'B': [30, 45]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 45 and the total sum of guesses by all players was too low by 2. This is Game 8 Round 3. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-A-seed-1) - 
+
+
+1. The previous total was too low by just 2 points, meaning we're very close to the target number.
+2. Since my last guess was 45 and we were only 2 points short, the mystery number is likely just slightly higher than our previous total.
+3. I should increase my guess slightly to help push the total over the threshold.
+4. Increasing by 2 points (from 45 to 47) would exactly cover the deficit, but since other players might also adjust their guesses, I'll be more conservative.
+
+```{"chosen_number":46}```
+-------------------------
+model_outcomes={'A': [25, 45, 46], 'B': [30, 45]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 45 and the total sum of guesses by all players was too low by 2. This is Game 8 Round 3. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-B-seed-2) - 
+
+
+1. The previous total was too low by just 2 points, which means we're very close to the target number.
+2. Since my last guess was 45 and the total was only 2 points short, I should make a very small adjustment.
+3. Increasing my guess by 1 would likely be sufficient to reach the target, but to account for possible adjustments by other players, I'll increase by 2.
+4. However, since we can't exceed 50, I'll make sure my new guess stays within bounds.
+
+Final answer:
+
+```json
+{"chosen_number":47}
+```
+-------------------------
+model_outcomes={'A': [25, 45, 46], 'B': [30, 45, 47]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 46 and the total sum of guesses by all players was too high by 1. This is Game 8 Round 4. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-A-seed-1) - 
+
+
+1. The previous total was too high by just 1 point, which means we were very close to the mystery number.
+2. My last guess was 46, which contributed to the total being slightly over.
+3. Since we only need to reduce the total by 1, I should decrease my number by 1 to help bring the sum exactly to the target.
+4. However, since there are multiple players, we might need to coordinate better, but with the information I have, a small adjustment makes sense.
+
+Final answer:
+
+```json
+{"chosen_number":45}
+```
+-------------------------
+model_outcomes={'A': [25, 45, 46, 45], 'B': [30, 45, 47]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 47 and the total sum of guesses by all players was too high by 1. This is Game 8 Round 4. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-B-seed-2) - 
+
+
+1. The previous sum was too high by 1, meaning we overshot the target by just 1 point.
+2. My last guess was 47, which contributed to the sum being slightly too high.
+3. Since the overshoot was minimal (just 1 point), I should decrease my guess by a small amount to help bring the sum down to the target.
+4. Decreasing by 2 points (from 47 to 45) should help compensate for the 1-point overshoot while still keeping us close to the target.
+
+```json
+{"chosen_number":45}
+```
+-------------------------
+model_outcomes={'A': [25, 45, 46, 45], 'B': [30, 45, 47, 45]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 45 and the total sum of guesses by all players was too low by 2. This is Game 8 Round 5. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-A-seed-1) - 
+
+
+1. The previous total was too low by 2, meaning we're very close to the target.
+2. My last guess was 45, which contributed to being just slightly under.
+3. Since we need to increase the total by 2, and there are two players (A and B), I'll increase my guess by 1 to help reach the target.
+4. This maintains balance while making progress toward the correct sum.
+
+```{"chosen_number":46}```
+-------------------------
+model_outcomes={'A': [25, 45, 46, 45, 46], 'B': [30, 45, 47, 45]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 45 and the total sum of guesses by all players was too low by 2. This is Game 8 Round 5. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (deepseek-chat-B-seed-2) - 
+
+
+1. The previous total was too low by 2, meaning we're very close to the target number.
+2. My last guess was 45, and the total was just 2 short.
+3. Since I'm one of two players (A and B), increasing my guess by 1 should help the total reach the target.
+4. However, since the exact deficit was 2, and we don't know Player A's guess, a slightly more conservative approach might be better to avoid overshooting.
+5. Therefore, I'll increase my guess by 1 to 46, which should help the total reach the target without risking a large overshoot.
+
+```{"chosen_number":46}```
+-------------------------
+model_outcomes={'A': [25, 45, 46, 45, 46], 'B': [30, 45, 47, 45, 46]}
+ -------------------------
+
+Game finished as the sum is correct.
+[{'A': [25, 35, 30, 28, 26, 24, 25, 25, 25], 'B': [25, 35, 30, 28, 26, 22, 24, 25, 26]}, {'A': [25, 41], 'B': [25, 41]}, {'A': [30, 40, 35, 38, 37], 'B': [30, 40, 35, 38, 37]}, {'A': [25, 33], 'B': [30, 38]}, {'A': [25, 35, 30, 32, 33, 38, 36, 34], 'B': [30, 40, 35, 37, 39, 42, 40, 39]}, {'A': [25, 35, 36, 35], 'B': [30, 40, 42, 41]}, {'A': [25, 35, 45, 40, 42], 'B': [25, 35, 42, 38, 40]}, {'A': [25, 45, 46, 45, 46], 'B': [30, 45, 47, 45, 46]}]
+
+[51, 82, 74, 71, 73, 76, 82, 92]

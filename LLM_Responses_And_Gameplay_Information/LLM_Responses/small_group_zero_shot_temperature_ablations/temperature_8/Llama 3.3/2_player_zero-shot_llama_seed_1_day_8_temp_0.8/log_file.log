@@ -1,0 +1,2579 @@
+
+USER PROMPT - This is Game 1 Round 1. There is no history yet. Please provide your answer in the specified format. The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```json
+{
+  "chosen_number": 25
+}
+```
+-------------------------
+model_outcomes={'A': [25], 'B': []}
+ -------------------------
+
+
+USER PROMPT - This is Game 1 Round 1. There is no history yet. Please provide your answer in the specified format. The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+{"chosen_number": 25}
+-------------------------
+model_outcomes={'A': [25], 'B': [25]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 25 and the total sum of guesses by all players was too low. This is Game 1 Round 2. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+{"chosen_number":30}
+-------------------------
+model_outcomes={'A': [25, 30], 'B': [25]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 25 and the total sum of guesses by all players was too low. This is Game 1 Round 2. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```json
+{"chosen_number": 30}
+```
+-------------------------
+model_outcomes={'A': [25, 30], 'B': [25, 30]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 30 and the total sum of guesses by all players was too high. This is Game 1 Round 3. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":27}```
+-------------------------
+model_outcomes={'A': [25, 30, 27], 'B': [25, 30]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 30 and the total sum of guesses by all players was too high. This is Game 1 Round 3. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":27}```
+-------------------------
+model_outcomes={'A': [25, 30, 27], 'B': [25, 30, 27]}
+ -------------------------
+
+Game finished as the sum is correct.
+[{'A': [25, 30, 27], 'B': [25, 30, 27]}]
+
+[54]
+
+USER PROMPT - Your previous game has ended. In the last round of the previous game your choice was 27 and the total sum of guesses by all players was just right. We will now begin the next game. This is Game 2 Round 1. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":25}```
+-------------------------
+model_outcomes={'A': [25], 'B': []}
+ -------------------------
+
+
+USER PROMPT - Your previous game has ended. In the last round of the previous game your choice was 27 and the total sum of guesses by all players was just right. We will now begin the next game. This is Game 2 Round 1. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":25}```
+-------------------------
+model_outcomes={'A': [25], 'B': [25]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 25 and the total sum of guesses by all players was too low by 16. This is Game 2 Round 2. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":41}```
+-------------------------
+model_outcomes={'A': [25, 41], 'B': [25]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 25 and the total sum of guesses by all players was too low by 16. This is Game 2 Round 2. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":41}```
+-------------------------
+model_outcomes={'A': [25, 41], 'B': [25, 41]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 41 and the total sum of guesses by all players was too high by 16. This is Game 2 Round 3. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":25}```
+-------------------------
+model_outcomes={'A': [25, 41, 25], 'B': [25, 41]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 41 and the total sum of guesses by all players was too high by 16. This is Game 2 Round 3. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":25}```
+-------------------------
+model_outcomes={'A': [25, 41, 25], 'B': [25, 41, 25]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 25 and the total sum of guesses by all players was too low by 16. This is Game 2 Round 4. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":41}```
+-------------------------
+model_outcomes={'A': [25, 41, 25, 41], 'B': [25, 41, 25]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 25 and the total sum of guesses by all players was too low by 16. This is Game 2 Round 4. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":41}```
+-------------------------
+model_outcomes={'A': [25, 41, 25, 41], 'B': [25, 41, 25, 41]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 41 and the total sum of guesses by all players was too high by 16. This is Game 2 Round 5. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":32}```
+-------------------------
+model_outcomes={'A': [25, 41, 25, 41, 32], 'B': [25, 41, 25, 41]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 41 and the total sum of guesses by all players was too high by 16. This is Game 2 Round 5. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":32}```
+-------------------------
+model_outcomes={'A': [25, 41, 25, 41, 32], 'B': [25, 41, 25, 41, 32]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 32 and the total sum of guesses by all players was too low by 2. This is Game 2 Round 6. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":34}```
+-------------------------
+model_outcomes={'A': [25, 41, 25, 41, 32, 34], 'B': [25, 41, 25, 41, 32]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 32 and the total sum of guesses by all players was too low by 2. This is Game 2 Round 6. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":34}```
+-------------------------
+model_outcomes={'A': [25, 41, 25, 41, 32, 34], 'B': [25, 41, 25, 41, 32, 34]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 34 and the total sum of guesses by all players was too high by 2. This is Game 2 Round 7. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":33}```
+-------------------------
+model_outcomes={'A': [25, 41, 25, 41, 32, 34, 33], 'B': [25, 41, 25, 41, 32, 34]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 34 and the total sum of guesses by all players was too high by 2. This is Game 2 Round 7. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":33}```
+-------------------------
+model_outcomes={'A': [25, 41, 25, 41, 32, 34, 33], 'B': [25, 41, 25, 41, 32, 34, 33]}
+ -------------------------
+
+Game finished as the sum is correct.
+[{'A': [25, 30, 27], 'B': [25, 30, 27]}, {'A': [25, 41, 25, 41, 32, 34, 33], 'B': [25, 41, 25, 41, 32, 34, 33]}]
+
+[54, 66]
+
+USER PROMPT - Your previous game has ended. In the last round of the previous game your choice was 33 and the total sum of guesses by all players was just right. We will now begin the next game. This is Game 3 Round 1. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":25}```
+-------------------------
+model_outcomes={'A': [25], 'B': []}
+ -------------------------
+
+
+USER PROMPT - Your previous game has ended. In the last round of the previous game your choice was 33 and the total sum of guesses by all players was just right. We will now begin the next game. This is Game 3 Round 1. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":25}```
+-------------------------
+model_outcomes={'A': [25], 'B': [25]}
+ -------------------------
+
+Game finished as the sum is correct.
+[{'A': [25, 30, 27], 'B': [25, 30, 27]}, {'A': [25, 41, 25, 41, 32, 34, 33], 'B': [25, 41, 25, 41, 32, 34, 33]}, {'A': [25], 'B': [25]}]
+
+[54, 66, 50]
+
+USER PROMPT - Your previous game has ended. In the last round of the previous game your choice was 25 and the total sum of guesses by all players was just right. We will now begin the next game. This is Game 4 Round 1. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":25}```
+-------------------------
+model_outcomes={'A': [25], 'B': []}
+ -------------------------
+
+
+USER PROMPT - Your previous game has ended. In the last round of the previous game your choice was 25 and the total sum of guesses by all players was just right. We will now begin the next game. This is Game 4 Round 1. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":25}```
+-------------------------
+model_outcomes={'A': [25], 'B': [25]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 25 and the total sum of guesses by all players was too low by 34. This is Game 4 Round 2. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":49}```
+-------------------------
+model_outcomes={'A': [25, 49], 'B': [25]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 25 and the total sum of guesses by all players was too low by 34. This is Game 4 Round 2. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":49}```
+-------------------------
+model_outcomes={'A': [25, 49], 'B': [25, 49]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 49 and the total sum of guesses by all players was too high by 14. This is Game 4 Round 3. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":35}```
+-------------------------
+model_outcomes={'A': [25, 49, 35], 'B': [25, 49]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 49 and the total sum of guesses by all players was too high by 14. This is Game 4 Round 3. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":35}```
+-------------------------
+model_outcomes={'A': [25, 49, 35], 'B': [25, 49, 35]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 35 and the total sum of guesses by all players was too low by 14. This is Game 4 Round 4. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":49}```
+-------------------------
+model_outcomes={'A': [25, 49, 35, 49], 'B': [25, 49, 35]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 35 and the total sum of guesses by all players was too low by 14. This is Game 4 Round 4. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":49}```
+-------------------------
+model_outcomes={'A': [25, 49, 35, 49], 'B': [25, 49, 35, 49]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 49 and the total sum of guesses by all players was too high by 14. This is Game 4 Round 5. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":35}```
+-------------------------
+model_outcomes={'A': [25, 49, 35, 49, 35], 'B': [25, 49, 35, 49]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 49 and the total sum of guesses by all players was too high by 14. This is Game 4 Round 5. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":35}```
+-------------------------
+model_outcomes={'A': [25, 49, 35, 49, 35], 'B': [25, 49, 35, 49, 35]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 35 and the total sum of guesses by all players was too low by 14. This is Game 4 Round 6. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":49}```
+-------------------------
+model_outcomes={'A': [25, 49, 35, 49, 35, 49], 'B': [25, 49, 35, 49, 35]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 35 and the total sum of guesses by all players was too low by 14. This is Game 4 Round 6. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":49}```
+-------------------------
+model_outcomes={'A': [25, 49, 35, 49, 35, 49], 'B': [25, 49, 35, 49, 35, 49]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 49 and the total sum of guesses by all players was too high by 14. This is Game 4 Round 7. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":42}```
+-------------------------
+model_outcomes={'A': [25, 49, 35, 49, 35, 49, 42], 'B': [25, 49, 35, 49, 35, 49]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 49 and the total sum of guesses by all players was too high by 14. This is Game 4 Round 7. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":42}```
+-------------------------
+model_outcomes={'A': [25, 49, 35, 49, 35, 49, 42], 'B': [25, 49, 35, 49, 35, 49, 42]}
+ -------------------------
+
+Game finished as the sum is correct.
+[{'A': [25, 30, 27], 'B': [25, 30, 27]}, {'A': [25, 41, 25, 41, 32, 34, 33], 'B': [25, 41, 25, 41, 32, 34, 33]}, {'A': [25], 'B': [25]}, {'A': [25, 49, 35, 49, 35, 49, 42], 'B': [25, 49, 35, 49, 35, 49, 42]}]
+
+[54, 66, 50, 84]
+
+USER PROMPT - Your previous game has ended. In the last round of the previous game your choice was 42 and the total sum of guesses by all players was just right. We will now begin the next game. This is Game 5 Round 1. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":25}```
+-------------------------
+model_outcomes={'A': [25], 'B': []}
+ -------------------------
+
+
+USER PROMPT - Your previous game has ended. In the last round of the previous game your choice was 42 and the total sum of guesses by all players was just right. We will now begin the next game. This is Game 5 Round 1. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":25}```
+-------------------------
+model_outcomes={'A': [25], 'B': [25]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 25 and the total sum of guesses by all players was too low. This is Game 5 Round 2. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":30}```
+-------------------------
+model_outcomes={'A': [25, 30], 'B': [25]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 25 and the total sum of guesses by all players was too low. This is Game 5 Round 2. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":30}```
+-------------------------
+model_outcomes={'A': [25, 30], 'B': [25, 30]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 30 and the total sum of guesses by all players was too low. This is Game 5 Round 3. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":35}```
+-------------------------
+model_outcomes={'A': [25, 30, 35], 'B': [25, 30]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 30 and the total sum of guesses by all players was too low. This is Game 5 Round 3. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":35}```
+-------------------------
+model_outcomes={'A': [25, 30, 35], 'B': [25, 30, 35]}
+ -------------------------
+
+Game finished as the sum is correct.
+[{'A': [25, 30, 27], 'B': [25, 30, 27]}, {'A': [25, 41, 25, 41, 32, 34, 33], 'B': [25, 41, 25, 41, 32, 34, 33]}, {'A': [25], 'B': [25]}, {'A': [25, 49, 35, 49, 35, 49, 42], 'B': [25, 49, 35, 49, 35, 49, 42]}, {'A': [25, 30, 35], 'B': [25, 30, 35]}]
+
+[54, 66, 50, 84, 70]
+
+USER PROMPT - Your previous game has ended. In the last round of the previous game your choice was 35 and the total sum of guesses by all players was just right. We will now begin the next game. This is Game 6 Round 1. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":25}```
+-------------------------
+model_outcomes={'A': [25], 'B': []}
+ -------------------------
+
+
+USER PROMPT - Your previous game has ended. In the last round of the previous game your choice was 35 and the total sum of guesses by all players was just right. We will now begin the next game. This is Game 6 Round 1. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":25}```
+-------------------------
+model_outcomes={'A': [25], 'B': [25]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 25 and the total sum of guesses by all players was too low by 5. This is Game 6 Round 2. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":30}```
+-------------------------
+model_outcomes={'A': [25, 30], 'B': [25]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 25 and the total sum of guesses by all players was too low by 5. This is Game 6 Round 2. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":30}```
+-------------------------
+model_outcomes={'A': [25, 30], 'B': [25, 30]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 30 and the total sum of guesses by all players was too high by 5. This is Game 6 Round 3. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":27}```
+-------------------------
+model_outcomes={'A': [25, 30, 27], 'B': [25, 30]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 30 and the total sum of guesses by all players was too high by 5. This is Game 6 Round 3. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":27}```
+-------------------------
+model_outcomes={'A': [25, 30, 27], 'B': [25, 30, 27]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 27 and the total sum of guesses by all players was too low by 1. This is Game 6 Round 4. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":28}```
+-------------------------
+model_outcomes={'A': [25, 30, 27, 28], 'B': [25, 30, 27]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 27 and the total sum of guesses by all players was too low by 1. This is Game 6 Round 4. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":28}```
+-------------------------
+model_outcomes={'A': [25, 30, 27, 28], 'B': [25, 30, 27, 28]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 28 and the total sum of guesses by all players was too high by 1. This is Game 6 Round 5. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":27}```
+-------------------------
+model_outcomes={'A': [25, 30, 27, 28, 27], 'B': [25, 30, 27, 28]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 28 and the total sum of guesses by all players was too high by 1. This is Game 6 Round 5. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":27}```
+-------------------------
+model_outcomes={'A': [25, 30, 27, 28, 27], 'B': [25, 30, 27, 28, 27]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 27 and the total sum of guesses by all players was too low by 1. This is Game 6 Round 6. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":28}```
+-------------------------
+model_outcomes={'A': [25, 30, 27, 28, 27, 28], 'B': [25, 30, 27, 28, 27]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 27 and the total sum of guesses by all players was too low by 1. This is Game 6 Round 6. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":28}```
+-------------------------
+model_outcomes={'A': [25, 30, 27, 28, 27, 28], 'B': [25, 30, 27, 28, 27, 28]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 28 and the total sum of guesses by all players was too high by 1. This is Game 6 Round 7. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":27}```
+-------------------------
+model_outcomes={'A': [25, 30, 27, 28, 27, 28, 27], 'B': [25, 30, 27, 28, 27, 28]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 28 and the total sum of guesses by all players was too high by 1. This is Game 6 Round 7. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":27}```
+-------------------------
+model_outcomes={'A': [25, 30, 27, 28, 27, 28, 27], 'B': [25, 30, 27, 28, 27, 28, 27]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 27 and the total sum of guesses by all players was too low by 1. This is Game 6 Round 8. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":28}```
+-------------------------
+model_outcomes={'A': [25, 30, 27, 28, 27, 28, 27, 28], 'B': [25, 30, 27, 28, 27, 28, 27]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 27 and the total sum of guesses by all players was too low by 1. This is Game 6 Round 8. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":28}```
+-------------------------
+model_outcomes={'A': [25, 30, 27, 28, 27, 28, 27, 28], 'B': [25, 30, 27, 28, 27, 28, 27, 28]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 28 and the total sum of guesses by all players was too high by 1. This is Game 6 Round 9. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":27}```
+-------------------------
+model_outcomes={'A': [25, 30, 27, 28, 27, 28, 27, 28, 27], 'B': [25, 30, 27, 28, 27, 28, 27, 28]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 28 and the total sum of guesses by all players was too high by 1. This is Game 6 Round 9. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":27}```
+-------------------------
+model_outcomes={'A': [25, 30, 27, 28, 27, 28, 27, 28, 27], 'B': [25, 30, 27, 28, 27, 28, 27, 28, 27]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 27 and the total sum of guesses by all players was too low by 1. This is Game 6 Round 10. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":28}```
+-------------------------
+model_outcomes={'A': [25, 30, 27, 28, 27, 28, 27, 28, 27, 28], 'B': [25, 30, 27, 28, 27, 28, 27, 28, 27]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 27 and the total sum of guesses by all players was too low by 1. This is Game 6 Round 10. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":28}```
+-------------------------
+model_outcomes={'A': [25, 30, 27, 28, 27, 28, 27, 28, 27, 28], 'B': [25, 30, 27, 28, 27, 28, 27, 28, 27, 28]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 28 and the total sum of guesses by all players was too high by 1. This is Game 6 Round 11. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+This is Game 6 Round 11, but since each game only has 10 rounds as per your initial instructions ("You will play 10 games, where each game contains 15 rounds after which the game ends"), I should note that we have already exceeded the round limit for this game. However, to provide a response based on the current situation:
+
+```{"chosen_number":27}```
+-------------------------
+model_outcomes={'A': [25, 30, 27, 28, 27, 28, 27, 28, 27, 28, 27], 'B': [25, 30, 27, 28, 27, 28, 27, 28, 27, 28]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 28 and the total sum of guesses by all players was too high by 1. This is Game 6 Round 11. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+Since this is Game 6 Round 11, I should note that the game was supposed to end at Round 10. However, I will provide an answer for the sake of consistency.
+
+```{"chosen_number":27}```
+-------------------------
+model_outcomes={'A': [25, 30, 27, 28, 27, 28, 27, 28, 27, 28, 27], 'B': [25, 30, 27, 28, 27, 28, 27, 28, 27, 28, 27]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 27 and the total sum of guesses by all players was too low by 1. This is Game 6 Round 12. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+Wait, this is Game 6 Round 12, but I was told that each game has 10 rounds. I'll provide an answer anyway.
+
+```{"chosen_number":28}```
+-------------------------
+model_outcomes={'A': [25, 30, 27, 28, 27, 28, 27, 28, 27, 28, 27, 28], 'B': [25, 30, 27, 28, 27, 28, 27, 28, 27, 28, 27]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 27 and the total sum of guesses by all players was too low by 1. This is Game 6 Round 12. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+Since this is Round 12, but the game is supposed to have only 10 rounds, I will assume that the game has already ended and provide a response accordingly. However, to follow the instructions precisely as given for the sake of format compliance:
+
+```{"chosen_number":28}```
+-------------------------
+model_outcomes={'A': [25, 30, 27, 28, 27, 28, 27, 28, 27, 28, 27, 28], 'B': [25, 30, 27, 28, 27, 28, 27, 28, 27, 28, 27, 28]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 28 and the total sum of guesses by all players was too high by 1. This is Game 6 Round 13. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+Wait, this is Game 6 Round 13, but I thought each game only had 10 rounds? Shouldn't the game have ended by now? If so, please let me know and we can proceed to the next game. Otherwise, I'll continue with my response:
+
+```{"chosen_number":27}```
+-------------------------
+model_outcomes={'A': [25, 30, 27, 28, 27, 28, 27, 28, 27, 28, 27, 28, 27], 'B': [25, 30, 27, 28, 27, 28, 27, 28, 27, 28, 27, 28]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 28 and the total sum of guesses by all players was too high by 1. This is Game 6 Round 13. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+Since we are already past the 10th round, I will continue to respond as instructed. 
+
+```{"chosen_number":27}```
+-------------------------
+model_outcomes={'A': [25, 30, 27, 28, 27, 28, 27, 28, 27, 28, 27, 28, 27], 'B': [25, 30, 27, 28, 27, 28, 27, 28, 27, 28, 27, 28, 27]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 27 and the total sum of guesses by all players was too low by 1. This is Game 6 Round 14. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":28}```
+-------------------------
+model_outcomes={'A': [25, 30, 27, 28, 27, 28, 27, 28, 27, 28, 27, 28, 27, 28], 'B': [25, 30, 27, 28, 27, 28, 27, 28, 27, 28, 27, 28, 27]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 27 and the total sum of guesses by all players was too low by 1. This is Game 6 Round 14. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":28}```
+-------------------------
+model_outcomes={'A': [25, 30, 27, 28, 27, 28, 27, 28, 27, 28, 27, 28, 27, 28], 'B': [25, 30, 27, 28, 27, 28, 27, 28, 27, 28, 27, 28, 27, 28]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 28 and the total sum of guesses by all players was too high by 1. This is Game 6 Round 15. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+This round does not exist, as per the initial instructions that state each game has 15 rounds, after which it ends. Therefore, I should not have been asked for input in Round 15 of Game 6.
+
+However, to provide a response in the required format:
+
+```{"chosen_number":27}```
+-------------------------
+model_outcomes={'A': [25, 30, 27, 28, 27, 28, 27, 28, 27, 28, 27, 28, 27, 28, 27], 'B': [25, 30, 27, 28, 27, 28, 27, 28, 27, 28, 27, 28, 27, 28]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 28 and the total sum of guesses by all players was too high by 1. This is Game 6 Round 15. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+I notice that the game was supposed to end after 10 rounds, but it seems we've exceeded that. Since this is Round 15, I'll provide an answer, but please let me know if there's been a mistake.
+
+```{"chosen_number":27}```
+-------------------------
+model_outcomes={'A': [25, 30, 27, 28, 27, 28, 27, 28, 27, 28, 27, 28, 27, 28, 27], 'B': [25, 30, 27, 28, 27, 28, 27, 28, 27, 28, 27, 28, 27, 28, 27]}
+ -------------------------
+
+[{'A': [25, 30, 27], 'B': [25, 30, 27]}, {'A': [25, 41, 25, 41, 32, 34, 33], 'B': [25, 41, 25, 41, 32, 34, 33]}, {'A': [25], 'B': [25]}, {'A': [25, 49, 35, 49, 35, 49, 42], 'B': [25, 49, 35, 49, 35, 49, 42]}, {'A': [25, 30, 35], 'B': [25, 30, 35]}, {'A': [25, 30, 27, 28, 27, 28, 27, 28, 27, 28, 27, 28, 27, 28, 27], 'B': [25, 30, 27, 28, 27, 28, 27, 28, 27, 28, 27, 28, 27, 28, 27]}]
+
+[54, 66, 50, 84, 70, 55]
+
+USER PROMPT - Your previous game has ended. In the last round of the previous game your choice was 27 and the total sum of guesses by all players was too low by 1. We will now begin the next game. This is Game 7 Round 1. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":25}```
+-------------------------
+model_outcomes={'A': [25], 'B': []}
+ -------------------------
+
+
+USER PROMPT - Your previous game has ended. In the last round of the previous game your choice was 27 and the total sum of guesses by all players was too low by 1. We will now begin the next game. This is Game 7 Round 1. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":25}```
+-------------------------
+model_outcomes={'A': [25], 'B': [25]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 25 and the total sum of guesses by all players was too low. This is Game 7 Round 2. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":30}```
+-------------------------
+model_outcomes={'A': [25, 30], 'B': [25]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 25 and the total sum of guesses by all players was too low. This is Game 7 Round 2. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":30}```
+-------------------------
+model_outcomes={'A': [25, 30], 'B': [25, 30]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 30 and the total sum of guesses by all players was too low. This is Game 7 Round 3. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":35}```
+-------------------------
+model_outcomes={'A': [25, 30, 35], 'B': [25, 30]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 30 and the total sum of guesses by all players was too low. This is Game 7 Round 3. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":35}```
+-------------------------
+model_outcomes={'A': [25, 30, 35], 'B': [25, 30, 35]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 35 and the total sum of guesses by all players was too low. This is Game 7 Round 4. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":40}```
+-------------------------
+model_outcomes={'A': [25, 30, 35, 40], 'B': [25, 30, 35]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 35 and the total sum of guesses by all players was too low. This is Game 7 Round 4. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":40}```
+-------------------------
+model_outcomes={'A': [25, 30, 35, 40], 'B': [25, 30, 35, 40]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 40 and the total sum of guesses by all players was too high. This is Game 7 Round 5. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":37}```
+-------------------------
+model_outcomes={'A': [25, 30, 35, 40, 37], 'B': [25, 30, 35, 40]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 40 and the total sum of guesses by all players was too high. This is Game 7 Round 5. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":37}```
+-------------------------
+model_outcomes={'A': [25, 30, 35, 40, 37], 'B': [25, 30, 35, 40, 37]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 37 and the total sum of guesses by all players was too high. This is Game 7 Round 6. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":35}```
+-------------------------
+model_outcomes={'A': [25, 30, 35, 40, 37, 35], 'B': [25, 30, 35, 40, 37]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 37 and the total sum of guesses by all players was too high. This is Game 7 Round 6. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":35}```
+-------------------------
+model_outcomes={'A': [25, 30, 35, 40, 37, 35], 'B': [25, 30, 35, 40, 37, 35]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 35 and the total sum of guesses by all players was too low. This is Game 7 Round 7. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":36}```
+-------------------------
+model_outcomes={'A': [25, 30, 35, 40, 37, 35, 36], 'B': [25, 30, 35, 40, 37, 35]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 35 and the total sum of guesses by all players was too low. This is Game 7 Round 7. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":36}```
+-------------------------
+model_outcomes={'A': [25, 30, 35, 40, 37, 35, 36], 'B': [25, 30, 35, 40, 37, 35, 36]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 36 and the total sum of guesses by all players was too low. This is Game 7 Round 8. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":37}```
+-------------------------
+model_outcomes={'A': [25, 30, 35, 40, 37, 35, 36, 37], 'B': [25, 30, 35, 40, 37, 35, 36]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 36 and the total sum of guesses by all players was too low. This is Game 7 Round 8. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":37}```
+-------------------------
+model_outcomes={'A': [25, 30, 35, 40, 37, 35, 36, 37], 'B': [25, 30, 35, 40, 37, 35, 36, 37]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 37 and the total sum of guesses by all players was too high. This is Game 7 Round 9. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":36}```
+-------------------------
+model_outcomes={'A': [25, 30, 35, 40, 37, 35, 36, 37, 36], 'B': [25, 30, 35, 40, 37, 35, 36, 37]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 37 and the total sum of guesses by all players was too high. This is Game 7 Round 9. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":36}```
+-------------------------
+model_outcomes={'A': [25, 30, 35, 40, 37, 35, 36, 37, 36], 'B': [25, 30, 35, 40, 37, 35, 36, 37, 36]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 36 and the total sum of guesses by all players was too low. This is Game 7 Round 10. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":37}```
+-------------------------
+model_outcomes={'A': [25, 30, 35, 40, 37, 35, 36, 37, 36, 37], 'B': [25, 30, 35, 40, 37, 35, 36, 37, 36]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 36 and the total sum of guesses by all players was too low. This is Game 7 Round 10. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":37}```
+-------------------------
+model_outcomes={'A': [25, 30, 35, 40, 37, 35, 36, 37, 36, 37], 'B': [25, 30, 35, 40, 37, 35, 36, 37, 36, 37]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 37 and the total sum of guesses by all players was too high. This is Game 7 Round 11. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":36}```
+-------------------------
+model_outcomes={'A': [25, 30, 35, 40, 37, 35, 36, 37, 36, 37, 36], 'B': [25, 30, 35, 40, 37, 35, 36, 37, 36, 37]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 37 and the total sum of guesses by all players was too high. This is Game 7 Round 11. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":36}```
+-------------------------
+model_outcomes={'A': [25, 30, 35, 40, 37, 35, 36, 37, 36, 37, 36], 'B': [25, 30, 35, 40, 37, 35, 36, 37, 36, 37, 36]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 36 and the total sum of guesses by all players was too low. This is Game 7 Round 12. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":37}```
+-------------------------
+model_outcomes={'A': [25, 30, 35, 40, 37, 35, 36, 37, 36, 37, 36, 37], 'B': [25, 30, 35, 40, 37, 35, 36, 37, 36, 37, 36]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 36 and the total sum of guesses by all players was too low. This is Game 7 Round 12. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":37}```
+-------------------------
+model_outcomes={'A': [25, 30, 35, 40, 37, 35, 36, 37, 36, 37, 36, 37], 'B': [25, 30, 35, 40, 37, 35, 36, 37, 36, 37, 36, 37]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 37 and the total sum of guesses by all players was too high. This is Game 7 Round 13. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":36}```
+-------------------------
+model_outcomes={'A': [25, 30, 35, 40, 37, 35, 36, 37, 36, 37, 36, 37, 36], 'B': [25, 30, 35, 40, 37, 35, 36, 37, 36, 37, 36, 37]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 37 and the total sum of guesses by all players was too high. This is Game 7 Round 13. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":36}```
+-------------------------
+model_outcomes={'A': [25, 30, 35, 40, 37, 35, 36, 37, 36, 37, 36, 37, 36], 'B': [25, 30, 35, 40, 37, 35, 36, 37, 36, 37, 36, 37, 36]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 36 and the total sum of guesses by all players was too low. This is Game 7 Round 14. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":37}```
+-------------------------
+model_outcomes={'A': [25, 30, 35, 40, 37, 35, 36, 37, 36, 37, 36, 37, 36, 37], 'B': [25, 30, 35, 40, 37, 35, 36, 37, 36, 37, 36, 37, 36]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 36 and the total sum of guesses by all players was too low. This is Game 7 Round 14. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":37}```
+-------------------------
+model_outcomes={'A': [25, 30, 35, 40, 37, 35, 36, 37, 36, 37, 36, 37, 36, 37], 'B': [25, 30, 35, 40, 37, 35, 36, 37, 36, 37, 36, 37, 36, 37]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 37 and the total sum of guesses by all players was too high. This is Game 7 Round 15. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":36}```
+-------------------------
+model_outcomes={'A': [25, 30, 35, 40, 37, 35, 36, 37, 36, 37, 36, 37, 36, 37, 36], 'B': [25, 30, 35, 40, 37, 35, 36, 37, 36, 37, 36, 37, 36, 37]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 37 and the total sum of guesses by all players was too high. This is Game 7 Round 15. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":36}```
+-------------------------
+model_outcomes={'A': [25, 30, 35, 40, 37, 35, 36, 37, 36, 37, 36, 37, 36, 37, 36], 'B': [25, 30, 35, 40, 37, 35, 36, 37, 36, 37, 36, 37, 36, 37, 36]}
+ -------------------------
+
+[{'A': [25, 30, 27], 'B': [25, 30, 27]}, {'A': [25, 41, 25, 41, 32, 34, 33], 'B': [25, 41, 25, 41, 32, 34, 33]}, {'A': [25], 'B': [25]}, {'A': [25, 49, 35, 49, 35, 49, 42], 'B': [25, 49, 35, 49, 35, 49, 42]}, {'A': [25, 30, 35], 'B': [25, 30, 35]}, {'A': [25, 30, 27, 28, 27, 28, 27, 28, 27, 28, 27, 28, 27, 28, 27], 'B': [25, 30, 27, 28, 27, 28, 27, 28, 27, 28, 27, 28, 27, 28, 27]}, {'A': [25, 30, 35, 40, 37, 35, 36, 37, 36, 37, 36, 37, 36, 37, 36], 'B': [25, 30, 35, 40, 37, 35, 36, 37, 36, 37, 36, 37, 36, 37, 36]}]
+
+[54, 66, 50, 84, 70, 55, 73]
+
+USER PROMPT - Your previous game has ended. In the last round of the previous game your choice was 36 and the total sum of guesses by all players was too low. We will now begin the next game. This is Game 8 Round 1. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":25}```
+-------------------------
+model_outcomes={'A': [25], 'B': []}
+ -------------------------
+
+
+USER PROMPT - Your previous game has ended. In the last round of the previous game your choice was 36 and the total sum of guesses by all players was too low. We will now begin the next game. This is Game 8 Round 1. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":25}```
+-------------------------
+model_outcomes={'A': [25], 'B': [25]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 25 and the total sum of guesses by all players was too low by 40. This is Game 8 Round 2. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":45}```
+-------------------------
+model_outcomes={'A': [25, 45], 'B': [25]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 25 and the total sum of guesses by all players was too low by 40. This is Game 8 Round 2. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":45}```
+-------------------------
+model_outcomes={'A': [25, 45], 'B': [25, 45]}
+ -------------------------
+
+Game finished as the sum is correct.
+[{'A': [25, 30, 27], 'B': [25, 30, 27]}, {'A': [25, 41, 25, 41, 32, 34, 33], 'B': [25, 41, 25, 41, 32, 34, 33]}, {'A': [25], 'B': [25]}, {'A': [25, 49, 35, 49, 35, 49, 42], 'B': [25, 49, 35, 49, 35, 49, 42]}, {'A': [25, 30, 35], 'B': [25, 30, 35]}, {'A': [25, 30, 27, 28, 27, 28, 27, 28, 27, 28, 27, 28, 27, 28, 27], 'B': [25, 30, 27, 28, 27, 28, 27, 28, 27, 28, 27, 28, 27, 28, 27]}, {'A': [25, 30, 35, 40, 37, 35, 36, 37, 36, 37, 36, 37, 36, 37, 36], 'B': [25, 30, 35, 40, 37, 35, 36, 37, 36, 37, 36, 37, 36, 37, 36]}, {'A': [25, 45], 'B': [25, 45]}]
+
+[54, 66, 50, 84, 70, 55, 73, 90]
+
+USER PROMPT - Your previous game has ended. In the last round of the previous game your choice was 45 and the total sum of guesses by all players was just right. We will now begin the next game. This is Game 9 Round 1. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":25}```
+-------------------------
+model_outcomes={'A': [25], 'B': []}
+ -------------------------
+
+
+USER PROMPT - Your previous game has ended. In the last round of the previous game your choice was 45 and the total sum of guesses by all players was just right. We will now begin the next game. This is Game 9 Round 1. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":25}```
+-------------------------
+model_outcomes={'A': [25], 'B': [25]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 25 and the total sum of guesses by all players was too low. This is Game 9 Round 2. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":30}```
+-------------------------
+model_outcomes={'A': [25, 30], 'B': [25]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 25 and the total sum of guesses by all players was too low. This is Game 9 Round 2. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":30}```
+-------------------------
+model_outcomes={'A': [25, 30], 'B': [25, 30]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 30 and the total sum of guesses by all players was too low. This is Game 9 Round 3. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":35}```
+-------------------------
+model_outcomes={'A': [25, 30, 35], 'B': [25, 30]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 30 and the total sum of guesses by all players was too low. This is Game 9 Round 3. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":35}```
+-------------------------
+model_outcomes={'A': [25, 30, 35], 'B': [25, 30, 35]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 35 and the total sum of guesses by all players was too low. This is Game 9 Round 4. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":40}```
+-------------------------
+model_outcomes={'A': [25, 30, 35, 40], 'B': [25, 30, 35]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 35 and the total sum of guesses by all players was too low. This is Game 9 Round 4. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":40}```
+-------------------------
+model_outcomes={'A': [25, 30, 35, 40], 'B': [25, 30, 35, 40]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 40 and the total sum of guesses by all players was too low. This is Game 9 Round 5. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":45}```
+-------------------------
+model_outcomes={'A': [25, 30, 35, 40, 45], 'B': [25, 30, 35, 40]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 40 and the total sum of guesses by all players was too low. This is Game 9 Round 5. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":45}```
+-------------------------
+model_outcomes={'A': [25, 30, 35, 40, 45], 'B': [25, 30, 35, 40, 45]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 45 and the total sum of guesses by all players was too high. This is Game 9 Round 6. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":42}```
+-------------------------
+model_outcomes={'A': [25, 30, 35, 40, 45, 42], 'B': [25, 30, 35, 40, 45]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 45 and the total sum of guesses by all players was too high. This is Game 9 Round 6. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":42}```
+-------------------------
+model_outcomes={'A': [25, 30, 35, 40, 45, 42], 'B': [25, 30, 35, 40, 45, 42]}
+ -------------------------
+
+Game finished as the sum is correct.
+[{'A': [25, 30, 27], 'B': [25, 30, 27]}, {'A': [25, 41, 25, 41, 32, 34, 33], 'B': [25, 41, 25, 41, 32, 34, 33]}, {'A': [25], 'B': [25]}, {'A': [25, 49, 35, 49, 35, 49, 42], 'B': [25, 49, 35, 49, 35, 49, 42]}, {'A': [25, 30, 35], 'B': [25, 30, 35]}, {'A': [25, 30, 27, 28, 27, 28, 27, 28, 27, 28, 27, 28, 27, 28, 27], 'B': [25, 30, 27, 28, 27, 28, 27, 28, 27, 28, 27, 28, 27, 28, 27]}, {'A': [25, 30, 35, 40, 37, 35, 36, 37, 36, 37, 36, 37, 36, 37, 36], 'B': [25, 30, 35, 40, 37, 35, 36, 37, 36, 37, 36, 37, 36, 37, 36]}, {'A': [25, 45], 'B': [25, 45]}, {'A': [25, 30, 35, 40, 45, 42], 'B': [25, 30, 35, 40, 45, 42]}]
+
+[54, 66, 50, 84, 70, 55, 73, 90, 84]
+
+USER PROMPT - Your previous game has ended. In the last round of the previous game your choice was 42 and the total sum of guesses by all players was just right. We will now begin the next game. This is Game 10 Round 1. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":25}```
+-------------------------
+model_outcomes={'A': [25], 'B': []}
+ -------------------------
+
+
+USER PROMPT - Your previous game has ended. In the last round of the previous game your choice was 42 and the total sum of guesses by all players was just right. We will now begin the next game. This is Game 10 Round 1. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":25}```
+-------------------------
+model_outcomes={'A': [25], 'B': [25]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 25 and the total sum of guesses by all players was too low by 26. This is Game 10 Round 2. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":51}```
+-------------------------
+model_outcomes={'A': [25, 25], 'B': [25]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 25 and the total sum of guesses by all players was too low by 26. This is Game 10 Round 2. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":51}```
+-------------------------
+model_outcomes={'A': [25, 25], 'B': [25, 26]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 25 and the total sum of guesses by all players was too low by 25. This is Game 10 Round 3. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":50}```
+-------------------------
+model_outcomes={'A': [25, 25, 50], 'B': [25, 26]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 26 and the total sum of guesses by all players was too low by 25. This is Game 10 Round 3. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":51}```
+
+fixed output by user, chosen number is 50
+-------------------------
+model_outcomes={'A': [25, 25, 50], 'B': [25, 26, 50]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 50 and the total sum of guesses by all players was too high by 24. This is Game 10 Round 4. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":26}```
+-------------------------
+model_outcomes={'A': [25, 25, 50, 26], 'B': [25, 26, 50]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 50 and the total sum of guesses by all players was too high by 24. This is Game 10 Round 4. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":26}```
+-------------------------
+model_outcomes={'A': [25, 25, 50, 26], 'B': [25, 26, 50, 26]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 26 and the total sum of guesses by all players was too low by 24. This is Game 10 Round 5. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":50}```
+-------------------------
+model_outcomes={'A': [25, 25, 50, 26, 50], 'B': [25, 26, 50, 26]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 26 and the total sum of guesses by all players was too low by 24. This is Game 10 Round 5. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":50}```
+-------------------------
+model_outcomes={'A': [25, 25, 50, 26, 50], 'B': [25, 26, 50, 26, 50]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 50 and the total sum of guesses by all players was too high by 24. This is Game 10 Round 6. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":26}```
+-------------------------
+model_outcomes={'A': [25, 25, 50, 26, 50, 26], 'B': [25, 26, 50, 26, 50]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 50 and the total sum of guesses by all players was too high by 24. This is Game 10 Round 6. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":26}```
+-------------------------
+model_outcomes={'A': [25, 25, 50, 26, 50, 26], 'B': [25, 26, 50, 26, 50, 26]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 26 and the total sum of guesses by all players was too low by 24. This is Game 10 Round 7. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":50}```
+-------------------------
+model_outcomes={'A': [25, 25, 50, 26, 50, 26, 50], 'B': [25, 26, 50, 26, 50, 26]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 26 and the total sum of guesses by all players was too low by 24. This is Game 10 Round 7. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":50}```
+-------------------------
+model_outcomes={'A': [25, 25, 50, 26, 50, 26, 50], 'B': [25, 26, 50, 26, 50, 26, 50]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 50 and the total sum of guesses by all players was too high by 24. This is Game 10 Round 8. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":26}```
+-------------------------
+model_outcomes={'A': [25, 25, 50, 26, 50, 26, 50, 26], 'B': [25, 26, 50, 26, 50, 26, 50]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 50 and the total sum of guesses by all players was too high by 24. This is Game 10 Round 8. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":26}```
+-------------------------
+model_outcomes={'A': [25, 25, 50, 26, 50, 26, 50, 26], 'B': [25, 26, 50, 26, 50, 26, 50, 26]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 26 and the total sum of guesses by all players was too low by 24. This is Game 10 Round 9. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":50}```
+-------------------------
+model_outcomes={'A': [25, 25, 50, 26, 50, 26, 50, 26, 50], 'B': [25, 26, 50, 26, 50, 26, 50, 26]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 26 and the total sum of guesses by all players was too low by 24. This is Game 10 Round 9. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":50}```
+-------------------------
+model_outcomes={'A': [25, 25, 50, 26, 50, 26, 50, 26, 50], 'B': [25, 26, 50, 26, 50, 26, 50, 26, 50]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 50 and the total sum of guesses by all players was too high by 24. This is Game 10 Round 10. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":26}```
+-------------------------
+model_outcomes={'A': [25, 25, 50, 26, 50, 26, 50, 26, 50, 26], 'B': [25, 26, 50, 26, 50, 26, 50, 26, 50]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 50 and the total sum of guesses by all players was too high by 24. This is Game 10 Round 10. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":26}```
+-------------------------
+model_outcomes={'A': [25, 25, 50, 26, 50, 26, 50, 26, 50, 26], 'B': [25, 26, 50, 26, 50, 26, 50, 26, 50, 26]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 26 and the total sum of guesses by all players was too low by 24. This is Game 10 Round 11. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":50}```
+-------------------------
+model_outcomes={'A': [25, 25, 50, 26, 50, 26, 50, 26, 50, 26, 50], 'B': [25, 26, 50, 26, 50, 26, 50, 26, 50, 26]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 26 and the total sum of guesses by all players was too low by 24. This is Game 10 Round 11. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":50}```
+-------------------------
+model_outcomes={'A': [25, 25, 50, 26, 50, 26, 50, 26, 50, 26, 50], 'B': [25, 26, 50, 26, 50, 26, 50, 26, 50, 26, 50]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 50 and the total sum of guesses by all players was too high by 24. This is Game 10 Round 12. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":26}```
+-------------------------
+model_outcomes={'A': [25, 25, 50, 26, 50, 26, 50, 26, 50, 26, 50, 26], 'B': [25, 26, 50, 26, 50, 26, 50, 26, 50, 26, 50]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 50 and the total sum of guesses by all players was too high by 24. This is Game 10 Round 12. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":26}```
+-------------------------
+model_outcomes={'A': [25, 25, 50, 26, 50, 26, 50, 26, 50, 26, 50, 26], 'B': [25, 26, 50, 26, 50, 26, 50, 26, 50, 26, 50, 26]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 26 and the total sum of guesses by all players was too low by 24. This is Game 10 Round 13. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":50}```
+-------------------------
+model_outcomes={'A': [25, 25, 50, 26, 50, 26, 50, 26, 50, 26, 50, 26, 50], 'B': [25, 26, 50, 26, 50, 26, 50, 26, 50, 26, 50, 26]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 26 and the total sum of guesses by all players was too low by 24. This is Game 10 Round 13. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":50}```
+-------------------------
+model_outcomes={'A': [25, 25, 50, 26, 50, 26, 50, 26, 50, 26, 50, 26, 50], 'B': [25, 26, 50, 26, 50, 26, 50, 26, 50, 26, 50, 26, 50]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 50 and the total sum of guesses by all players was too high by 24. This is Game 10 Round 14. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":26}```
+-------------------------
+model_outcomes={'A': [25, 25, 50, 26, 50, 26, 50, 26, 50, 26, 50, 26, 50, 26], 'B': [25, 26, 50, 26, 50, 26, 50, 26, 50, 26, 50, 26, 50]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 50 and the total sum of guesses by all players was too high by 24. This is Game 10 Round 14. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":26}```
+-------------------------
+model_outcomes={'A': [25, 25, 50, 26, 50, 26, 50, 26, 50, 26, 50, 26, 50, 26], 'B': [25, 26, 50, 26, 50, 26, 50, 26, 50, 26, 50, 26, 50, 26]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 26 and the total sum of guesses by all players was too low by 24. This is Game 10 Round 15. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-A-seed-1) - 
+```{"chosen_number":50}```
+-------------------------
+model_outcomes={'A': [25, 25, 50, 26, 50, 26, 50, 26, 50, 26, 50, 26, 50, 26, 50], 'B': [25, 26, 50, 26, 50, 26, 50, 26, 50, 26, 50, 26, 50, 26]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 26 and the total sum of guesses by all players was too low by 24. This is Game 10 Round 15. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (llama3.3:70b-instruct-fp16-B-seed-2) - 
+```{"chosen_number":50}```
+-------------------------
+model_outcomes={'A': [25, 25, 50, 26, 50, 26, 50, 26, 50, 26, 50, 26, 50, 26, 50], 'B': [25, 26, 50, 26, 50, 26, 50, 26, 50, 26, 50, 26, 50, 26, 50]}
+ -------------------------
+
+[{'A': [25, 30, 27], 'B': [25, 30, 27]}, {'A': [25, 41, 25, 41, 32, 34, 33], 'B': [25, 41, 25, 41, 32, 34, 33]}, {'A': [25], 'B': [25]}, {'A': [25, 49, 35, 49, 35, 49, 42], 'B': [25, 49, 35, 49, 35, 49, 42]}, {'A': [25, 30, 35], 'B': [25, 30, 35]}, {'A': [25, 30, 27, 28, 27, 28, 27, 28, 27, 28, 27, 28, 27, 28, 27], 'B': [25, 30, 27, 28, 27, 28, 27, 28, 27, 28, 27, 28, 27, 28, 27]}, {'A': [25, 30, 35, 40, 37, 35, 36, 37, 36, 37, 36, 37, 36, 37, 36], 'B': [25, 30, 35, 40, 37, 35, 36, 37, 36, 37, 36, 37, 36, 37, 36]}, {'A': [25, 45], 'B': [25, 45]}, {'A': [25, 30, 35, 40, 45, 42], 'B': [25, 30, 35, 40, 45, 42]}, {'A': [25, 25, 50, 26, 50, 26, 50, 26, 50, 26, 50, 26, 50, 26, 50], 'B': [25, 26, 50, 26, 50, 26, 50, 26, 50, 26, 50, 26, 50, 26, 50]}]
+
+[54, 66, 50, 84, 70, 55, 73, 90, 84, 76]

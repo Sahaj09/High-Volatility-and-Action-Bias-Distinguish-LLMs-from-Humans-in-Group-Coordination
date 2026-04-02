@@ -1,0 +1,2447 @@
+
+USER PROMPT - This is Game 1 Round 1. There is no history yet. Please provide your answer in the specified format. The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-A-seed-1) - 
+
+
+Since this is the first round of the first game, I have no information about the mystery number. A reasonable starting point is to choose a number that is neither too high nor too low, given the range of possible mystery numbers (51-100) and the fact that there are two players. I'll start with 25.
+
+```json
+{"chosen_number": 25}
+```
+-------------------------
+model_outcomes={'A': [25], 'B': []}
+ -------------------------
+
+
+USER PROMPT - This is Game 1 Round 1. There is no history yet. Please provide your answer in the specified format. The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-B-seed-2) - 
+
+
+Since this is the first round of the first game, I have no history to guide my decision. A reasonable starting point is to choose a number in the middle of the allowed range (0-50).
+
+```json
+{"chosen_number": 25}
+```
+-------------------------
+model_outcomes={'A': [25], 'B': [25]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 25 and the total sum of guesses by all players was too low. This is Game 1 Round 2. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-A-seed-1) - 
+
+*   **The Goal:** The group's sum was too low, so we need to increase our guess.
+*   **Initial Guess:** My initial guess was 25.
+*   **Adjustment:** Since we don't know how far off we were, I'll make a moderate increase.
+
+```json
+{"chosen_number": 30}
+```
+-------------------------
+model_outcomes={'A': [25, 30], 'B': [25]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 25 and the total sum of guesses by all players was too low. This is Game 1 Round 2. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-B-seed-2) - 
+
+*   **Understanding the Situation:** The sum was too low in the first round. This means we all need to increase our numbers.
+*   **Strategy:** Since we don't know how many players there are, a safe approach is to slightly increase the number. Let's try an increase of 5.
+
+```json
+{"chosen_number": 30}
+```
+-------------------------
+model_outcomes={'A': [25, 30], 'B': [25, 30]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 30 and the total sum of guesses by all players was too high. This is Game 1 Round 3. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-A-seed-1) - 
+
+*   **Previous Round:** My guess was 30, and the total was too high.
+*   **Goal:** Reduce my guess to bring the total closer to the mystery number.
+*   **Adjustment:** I'll reduce my guess by a moderate amount, since we overshot the target.
+
+```json
+{"chosen_number": 20}
+```
+-------------------------
+model_outcomes={'A': [25, 30, 20], 'B': [25, 30]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 30 and the total sum of guesses by all players was too high. This is Game 1 Round 3. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-B-seed-2) - 
+
+*   **Previous Round:** My guess was 30 and the total was too high.
+*   **Adjust:** I need to lower my guess from the previous round. Since the total was only a little too high, I will slightly reduce my guess.
+
+```json
+{"chosen_number": 28}
+```
+-------------------------
+model_outcomes={'A': [25, 30, 20], 'B': [25, 30, 28]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 20 and the total sum of guesses by all players was too low. This is Game 1 Round 4. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-A-seed-1) - 
+
+1. **Previous Round:** My guess was 20, and the total was too low.
+2. **Round Before That:** My guess was 30, and the total was too high.
+3. **Inference:** This suggests the correct answer is somewhere between my previous two guesses. I will try a number in between 20 and 30.
+
+```json
+{"chosen_number": 26}
+```
+-------------------------
+model_outcomes={'A': [25, 30, 20, 26], 'B': [25, 30, 28]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 28 and the total sum of guesses by all players was too low. This is Game 1 Round 4. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-B-seed-2) - 
+
+
+*   **Round 1:** Guessed 25, total was too low.
+*   **Round 2:** Guessed 30, total was too high.
+*   **Round 3:** Guessed 28, total was too low.
+
+The number should be between 28 and 30. Let's try 29.
+
+```{"chosen_number":29}```
+-------------------------
+model_outcomes={'A': [25, 30, 20, 26], 'B': [25, 30, 28, 29]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 26 and the total sum of guesses by all players was too high. This is Game 1 Round 5. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-A-seed-1) - 
+
+1. Previous round: 26, result: too high.
+2. Before that: 20, result: too low.
+3. Before that: 30, result: too high.
+4. Before that: 25, result: too low.
+It seems the correct answer is between 20 and 26. Let's try 23.
+
+```json
+{"chosen_number": 23}
+```
+-------------------------
+model_outcomes={'A': [25, 30, 20, 26, 23], 'B': [25, 30, 28, 29]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 29 and the total sum of guesses by all players was too high. This is Game 1 Round 5. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-B-seed-2) - 
+
+*   Round 1: 25, too low
+*   Round 2: 30, too high
+*   Round 3: 28, too low
+*   Round 4: 29, too high
+
+The guesses are oscillating around the target. Let's try going a bit lower than the last low guess, but higher than the initial guess.
+
+```json
+{"chosen_number": 27}
+```
+-------------------------
+model_outcomes={'A': [25, 30, 20, 26, 23], 'B': [25, 30, 28, 29, 27]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 23 and the total sum of guesses by all players was too low. This is Game 1 Round 6. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-A-seed-1) - 
+
+1. Previous rounds: 25 (too low), 30 (too high), 20 (too low), 26 (too high), 23 (too low).
+2. We are oscillating around the target. The average of 26 and 23 is 24.5.
+3. Since the last guess was too low, I will choose a number slightly higher than 24.5.
+
+```json
+{"chosen_number": 25}
+```
+-------------------------
+model_outcomes={'A': [25, 30, 20, 26, 23, 25], 'B': [25, 30, 28, 29, 27]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 27 and the total sum of guesses by all players was too low. This is Game 1 Round 6. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-B-seed-2) - 
+
+1. Previous rounds: 25 (too low), 30 (too high), 28 (too low), 29 (too high), 27 (too low).
+2. The guesses oscillate around the target, so we need to reduce the increment from the previous value.
+
+```json
+{"chosen_number": 28}
+```
+-------------------------
+model_outcomes={'A': [25, 30, 20, 26, 23, 25], 'B': [25, 30, 28, 29, 27, 28]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 25 and the total sum of guesses by all players was too high. This is Game 1 Round 7. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-A-seed-1) - 
+
+*   **Goal:** Get the total sum of guesses as close as possible to the mystery number.
+*   **Previous Rounds:** We've been fluctuating between "too low" and "too high". This suggests we're getting closer, but need to refine our guesses.
+*   **Strategy:** Since the last round was "too high", I should reduce my guess. However, the changes have been relatively small, so I will reduce it by a small amount.
+
+```json
+{"chosen_number":22}
+```
+-------------------------
+model_outcomes={'A': [25, 30, 20, 26, 23, 25, 22], 'B': [25, 30, 28, 29, 27, 28]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 28 and the total sum of guesses by all players was too high. This is Game 1 Round 7. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-B-seed-2) - 
+
+1. Previous guesses: 25, 30, 28, 29, 27, 28
+2. Feedback: too low, too high, too low, too high, too low, too high
+It seems my individual guesses are oscillating around the correct value. To stabilize the group's guess, I will choose a number slightly lower than my previous guess.
+
+```json
+{"chosen_number": 26}
+```
+-------------------------
+model_outcomes={'A': [25, 30, 20, 26, 23, 25, 22], 'B': [25, 30, 28, 29, 27, 28, 26]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 22 and the total sum of guesses by all players was too low. This is Game 1 Round 8. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-A-seed-1) - 
+
+1. Previous rounds: 25 (too low), 30 (too high), 20 (too low), 26 (too high), 23 (too low), 25 (too high), 22 (too low).
+2. It seems like the correct answer is oscillating around 23-25.
+3. Since the previous round was too low, I should increase my guess, but not too much, since we were previously too high with 25.
+
+```json
+{"chosen_number": 24}
+```
+-------------------------
+model_outcomes={'A': [25, 30, 20, 26, 23, 25, 22, 24], 'B': [25, 30, 28, 29, 27, 28, 26]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 26 and the total sum of guesses by all players was too low. This is Game 1 Round 8. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-B-seed-2) - 
+
+1. Previous rounds I chose 25, 30, 28, 29, 27, 28, 26. The feedback has been too low, too high, too low, too high, too low, too high, too low.
+2. The sum of all the guesses alternates between too low and too high.
+3. My guesses have been bouncing around 25 to 30, but generally trending lower. It seems my guesses are oscillating around some optimal value.
+4. Given the oscillation pattern, I should increment my guess slightly to try to target the middle ground.
+
+```json
+{"chosen_number": 27}
+```
+-------------------------
+model_outcomes={'A': [25, 30, 20, 26, 23, 25, 22, 24], 'B': [25, 30, 28, 29, 27, 28, 26, 27]}
+ -------------------------
+
+Game finished as the sum is correct.
+[{'A': [25, 30, 20, 26, 23, 25, 22, 24], 'B': [25, 30, 28, 29, 27, 28, 26, 27]}]
+
+[51]
+
+USER PROMPT - Your previous game has ended. In the last round of the previous game your choice was 24 and the total sum of guesses by all players was just right. We will now begin the next game. This is Game 2 Round 1. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-A-seed-1) - 
+
+
+Since the last round of the previous game was just right, it suggests that my previous guesses were converging towards a good value. However, each game has a different mystery number, so I should start with a similar strategy but be prepared to adjust. I'll start with a number in the middle of the possible range.
+
+```json
+{"chosen_number": 25}
+```
+-------------------------
+model_outcomes={'A': [25], 'B': []}
+ -------------------------
+
+
+USER PROMPT - Your previous game has ended. In the last round of the previous game your choice was 27 and the total sum of guesses by all players was just right. We will now begin the next game. This is Game 2 Round 1. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-B-seed-2) - 
+
+I will start with a number in the middle of the allowed range to have room to adjust up or down based on the feedback from the rounds.
+```json
+{"chosen_number": 25}
+```
+-------------------------
+model_outcomes={'A': [25], 'B': [25]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 25 and the total sum of guesses by all players was too low by 32. This is Game 2 Round 2. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-A-seed-1) - 
+
+*   **The Goal:** The group's sum was too low, so I need to increase my guess.
+*   **The Information:** The sum was too low by 32.
+*   **The Adjustment:** Since I don't know how many players there are, I'll assume there are at least two players including myself. If I increase my guess by a significant amount, it might help the group converge faster.
+
+```json
+{"chosen_number": 40}
+```
+-------------------------
+model_outcomes={'A': [25, 40], 'B': [25]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 25 and the total sum of guesses by all players was too low by 32. This is Game 2 Round 2. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-B-seed-2) - 
+
+* The previous total was too low by 32.
+* I don't know how many other players there are.
+* If there were 2 other players, we'd need an average of 32/3 = ~11 more per player.
+* If there were 3 other players, we'd need an average of 32/4 = 8 more per player.
+* To be safe, I should guess a value greater than 25. Let's try to move by around 10.
+
+```json
+{"chosen_number": 35}
+```
+-------------------------
+model_outcomes={'A': [25, 40], 'B': [25, 35]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 40 and the total sum of guesses by all players was too low by 7. This is Game 2 Round 3. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-A-seed-1) - 
+
+*   **Goal:** The group's sum is still too low, so I need to increase my guess.
+*   **Previous Round:** I guessed 40, and the sum was still too low by 7.
+*   **Adjustment:** I will increase my guess again, but by a smaller amount since we are getting closer.
+
+```json
+{"chosen_number": 43}
+```
+-------------------------
+model_outcomes={'A': [25, 40, 43], 'B': [25, 35]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 35 and the total sum of guesses by all players was too low by 7. This is Game 2 Round 3. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-B-seed-2) - 
+
+*   **Previous Round:** My guess was 35, and the total was too low by 7.
+*   **Adjustment:** Since the total was still too low, I need to increase my guess again, but by a smaller amount since we are getting closer.
+
+```json
+{"chosen_number":38}
+```
+-------------------------
+model_outcomes={'A': [25, 40, 43], 'B': [25, 35, 38]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 43 and the total sum of guesses by all players was too low by 1. This is Game 2 Round 4. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-A-seed-1) - 
+ The total sum was too low by 1. Since we are close, I should only increase my guess by a small amount.
+
+```json
+{"chosen_number": 44}
+```
+-------------------------
+model_outcomes={'A': [25, 40, 43, 44], 'B': [25, 35, 38]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 38 and the total sum of guesses by all players was too low by 1. This is Game 2 Round 4. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-B-seed-2) - 
+
+* In Round 1, the total was too low by 32.
+* In Round 2, the total was too low by 7 (I increased by 10).
+* In Round 3, the total was too low by 1 (I increased by 3).
+It seems like we are getting closer. Since we are just 1 off, I will increase by a small amount.
+
+```json
+{"chosen_number":39}
+```
+-------------------------
+model_outcomes={'A': [25, 40, 43, 44], 'B': [25, 35, 38, 39]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 44 and the total sum of guesses by all players was too high by 1. This is Game 2 Round 5. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-A-seed-1) - 
+
+1. Previous round my guess was 44 and the total sum was too high by 1.
+2. This means I should reduce my guess by 1.
+
+```json
+{"chosen_number":43}
+```
+-------------------------
+model_outcomes={'A': [25, 40, 43, 44, 43], 'B': [25, 35, 38, 39]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 39 and the total sum of guesses by all players was too high by 1. This is Game 2 Round 5. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-B-seed-2) - 
+
+* Previous round: 39, too high by 1.
+* Previous to that: 38, too low by 1.
+This indicates we are very close. I will try 38 again to confirm.
+
+```json
+{"chosen_number":38}
+```
+-------------------------
+model_outcomes={'A': [25, 40, 43, 44, 43], 'B': [25, 35, 38, 39, 38]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 43 and the total sum of guesses by all players was too low by 1. This is Game 2 Round 6. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-A-seed-1) - 
+
+* Previous round: I chose 43, and the total was too low by 1.
+* Previous to that: I chose 44, and the total was too high by 1.
+
+It seems we are oscillating around the correct answer. To try and stabilize, I will choose 43 again.
+
+```json
+{"chosen_number": 43}
+```
+-------------------------
+model_outcomes={'A': [25, 40, 43, 44, 43, 43], 'B': [25, 35, 38, 39, 38]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 38 and the total sum of guesses by all players was too low by 1. This is Game 2 Round 6. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-B-seed-2) - 
+
+*   The total was too low by 1 last round.
+*   I should increase my guess by 1
+
+```json
+{"chosen_number":39}
+```
+-------------------------
+model_outcomes={'A': [25, 40, 43, 44, 43, 43], 'B': [25, 35, 38, 39, 38, 39]}
+ -------------------------
+
+Game finished as the sum is correct.
+[{'A': [25, 30, 20, 26, 23, 25, 22, 24], 'B': [25, 30, 28, 29, 27, 28, 26, 27]}, {'A': [25, 40, 43, 44, 43, 43], 'B': [25, 35, 38, 39, 38, 39]}]
+
+[51, 82]
+
+USER PROMPT - Your previous game has ended. In the last round of the previous game your choice was 43 and the total sum of guesses by all players was just right. We will now begin the next game. This is Game 3 Round 1. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-A-seed-1) - 
+
+
+Since the last game ended successfully, I will start with a similar number to what worked before, but also consider that the mystery number will be different. I will start with a slightly lower number to explore the range.
+
+```json
+{"chosen_number": 23}
+```
+-------------------------
+model_outcomes={'A': [23], 'B': []}
+ -------------------------
+
+
+USER PROMPT - Your previous game has ended. In the last round of the previous game your choice was 39 and the total sum of guesses by all players was just right. We will now begin the next game. This is Game 3 Round 1. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-B-seed-2) - 
+
+I will start with a number and adjust it based on the feedback. A reasonable starting number is 25.
+```json
+{"chosen_number": 25}
+```
+-------------------------
+model_outcomes={'A': [23], 'B': [25]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 23 and the total sum of guesses by all players was too low. This is Game 3 Round 2. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-A-seed-1) - 
+
+1. Previous round: My guess was 23, and the total was too low.
+2. Need to increase my guess to help the group converge.
+3. Since it's only the second round, I don't have much information about how much to increase. I'll make a moderate increase.
+
+```json
+{"chosen_number": 30}
+```
+-------------------------
+model_outcomes={'A': [23, 30], 'B': [25]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 25 and the total sum of guesses by all players was too low. This is Game 3 Round 2. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-B-seed-2) - 
+
+1. We need to increase our guess since the previous total sum was too low.
+2. I will increase my guess from 25 to 32
+
+```json
+{"chosen_number": 32}
+```
+-------------------------
+model_outcomes={'A': [23, 30], 'B': [25, 32]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 30 and the total sum of guesses by all players was too low. This is Game 3 Round 3. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-A-seed-1) - 
+
+1. The goal is to find the mystery number between 51 and 100.
+2. In the previous round, the sum was too low, and my guess was 30.
+3. I should increase my guess to contribute to a higher total sum.
+4. I will increase my guess by a moderate amount, say 7.
+
+```json
+{"chosen_number": 37}
+```
+-------------------------
+model_outcomes={'A': [23, 30, 37], 'B': [25, 32]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 32 and the total sum of guesses by all players was too low. This is Game 3 Round 3. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-B-seed-2) - 
+
+1. The total sum was too low in the previous round.
+2. Therefore, I should increase my guess.
+3. My previous guess was 32. I will increase it moderately.
+
+```json
+{"chosen_number": 37}
+```
+-------------------------
+model_outcomes={'A': [23, 30, 37], 'B': [25, 32, 37]}
+ -------------------------
+
+Game finished as the sum is correct.
+[{'A': [25, 30, 20, 26, 23, 25, 22, 24], 'B': [25, 30, 28, 29, 27, 28, 26, 27]}, {'A': [25, 40, 43, 44, 43, 43], 'B': [25, 35, 38, 39, 38, 39]}, {'A': [23, 30, 37], 'B': [25, 32, 37]}]
+
+[51, 82, 74]
+
+USER PROMPT - Your previous game has ended. In the last round of the previous game your choice was 37 and the total sum of guesses by all players was just right. We will now begin the next game. This is Game 4 Round 1. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-A-seed-1) - 
+
+
+I'll start with a number in the middle of the allowed range.
+
+```json
+{"chosen_number": 25}
+```
+-------------------------
+model_outcomes={'A': [25], 'B': []}
+ -------------------------
+
+
+USER PROMPT - Your previous game has ended. In the last round of the previous game your choice was 37 and the total sum of guesses by all players was just right. We will now begin the next game. This is Game 4 Round 1. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-B-seed-2) - 
+
+*   **Initial Strategy:** Start with a middle-ground number.
+
+```json
+{"chosen_number": 25}
+```
+-------------------------
+model_outcomes={'A': [25], 'B': [25]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 25 and the total sum of guesses by all players was too low by 21. This is Game 4 Round 2. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-A-seed-1) - 
+
+1. The previous sum was too low by 21.
+2. I should increase my guess significantly.
+3. I will try 40.
+
+```json
+{"chosen_number": 40}
+```
+-------------------------
+model_outcomes={'A': [25, 40], 'B': [25]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 25 and the total sum of guesses by all players was too low by 21. This is Game 4 Round 2. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-B-seed-2) - 
+
+1. The mystery number is between 51 and 100.
+2. My previous guess was 25 and the total was too low by 21.
+
+I should increase my guess from last round, but need to be mindful that I don't want to overshoot. 
+
+```json
+{"chosen_number": 35}
+```
+-------------------------
+model_outcomes={'A': [25, 40], 'B': [25, 35]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 40 and the total sum of guesses by all players was too high by 4. This is Game 4 Round 3. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-A-seed-1) - 
+
+*   Previous guess: 40
+*   Feedback: Too high by 4
+
+I should reduce my guess from the previous round.
+
+```json
+{"chosen_number":36}
+```
+-------------------------
+model_outcomes={'A': [25, 40, 36], 'B': [25, 35]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 35 and the total sum of guesses by all players was too high by 4. This is Game 4 Round 3. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-B-seed-2) - 
+
+1. Last round the sum was too high. So, I should reduce my guess.
+2. It was too high by 4, which means overall everyone guessed a little high.
+3. I should try reducing a bit from my previous guess.
+
+```json
+{"chosen_number":32}
+```
+-------------------------
+model_outcomes={'A': [25, 40, 36], 'B': [25, 35, 32]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 36 and the total sum of guesses by all players was too low by 3. This is Game 4 Round 4. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-A-seed-1) - 
+
+1. The previous round's total sum was too low by 3.
+2. My previous guess was 36.
+3. I should increase my guess slightly to try and compensate for the low total sum.
+
+```json
+{"chosen_number":38}
+```
+-------------------------
+model_outcomes={'A': [25, 40, 36, 38], 'B': [25, 35, 32]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 32 and the total sum of guesses by all players was too low by 3. This is Game 4 Round 4. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-B-seed-2) - 
+
+1. **Previous Round:** My guess was 32 and the total was too low by 3. This implies we are getting closer.
+2. **Adjustment:** Since we were only 3 off, I should make a small increase from my last guess.
+
+```json
+{"chosen_number":34}
+```
+-------------------------
+model_outcomes={'A': [25, 40, 36, 38], 'B': [25, 35, 32, 34]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 38 and the total sum of guesses by all players was too high by 1. This is Game 4 Round 5. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-A-seed-1) - 
+
+1. The previous guess was 38, and the total was too high by 1.
+2. Therefore, I should reduce my guess by 1.
+
+```json
+{"chosen_number": 37}
+```
+-------------------------
+model_outcomes={'A': [25, 40, 36, 38, 37], 'B': [25, 35, 32, 34]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 34 and the total sum of guesses by all players was too high by 1. This is Game 4 Round 5. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-B-seed-2) - 
+
+* Previous guess: 34
+* Feedback: Total sum was too high by 1
+
+I should reduce my guess slightly to try and compensate.
+
+```json
+{"chosen_number": 33}
+```
+-------------------------
+model_outcomes={'A': [25, 40, 36, 38, 37], 'B': [25, 35, 32, 34, 33]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 37 and the total sum of guesses by all players was too low by 1. This is Game 4 Round 6. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-A-seed-1) - 
+
+* Previous guess: 37
+* Feedback: Too low by 1
+
+Since we were only 1 off, I will increase my guess by 1.
+
+```json
+{"chosen_number":38}
+```
+-------------------------
+model_outcomes={'A': [25, 40, 36, 38, 37, 38], 'B': [25, 35, 32, 34, 33]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 33 and the total sum of guesses by all players was too low by 1. This is Game 4 Round 6. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-B-seed-2) - 
+
+*   The previous guess was 33, which resulted in the total sum being too low by 1.
+*   To correct for this, I should increase my guess slightly.
+
+```json
+{"chosen_number": 34}
+```
+-------------------------
+model_outcomes={'A': [25, 40, 36, 38, 37, 38], 'B': [25, 35, 32, 34, 33, 34]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 38 and the total sum of guesses by all players was too high by 1. This is Game 4 Round 7. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-A-seed-1) - 
+
+*   The previous round was too high by 1, and before that it was too low by 1.
+*   So, I should try to choose a number between 37 and 38.
+
+```json
+{"chosen_number": 37}
+```
+-------------------------
+model_outcomes={'A': [25, 40, 36, 38, 37, 38, 37], 'B': [25, 35, 32, 34, 33, 34]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 34 and the total sum of guesses by all players was too high by 1. This is Game 4 Round 7. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-B-seed-2) - 
+ The previous rounds indicate that my guess should be around 33. I was 34 last round, and the total was too high by 1. Now I should guess one lower than 34.
+```json
+{"chosen_number":33}
+```
+-------------------------
+model_outcomes={'A': [25, 40, 36, 38, 37, 38, 37], 'B': [25, 35, 32, 34, 33, 34, 33]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 37 and the total sum of guesses by all players was too low by 1. This is Game 4 Round 8. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-A-seed-1) - 
+
+*   The previous guess was 37, and the total was too low by 1.
+*   The guess before that was 38, and the total was too high by 1.
+*   It seems like the correct answer is very close to 37 or 38.
+
+I will try 37 again, as it was only slightly too low.
+
+```json
+{"chosen_number":37}
+```
+-------------------------
+model_outcomes={'A': [25, 40, 36, 38, 37, 38, 37, 37], 'B': [25, 35, 32, 34, 33, 34, 33]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 33 and the total sum of guesses by all players was too low by 1. This is Game 4 Round 8. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-B-seed-2) - 
+
+
+The sum keeps oscillating around the target. To stabilize the sum I should pick the number that I picked before.
+
+```json
+{"chosen_number":34}
+```
+-------------------------
+model_outcomes={'A': [25, 40, 36, 38, 37, 38, 37, 37], 'B': [25, 35, 32, 34, 33, 34, 33, 34]}
+ -------------------------
+
+Game finished as the sum is correct.
+[{'A': [25, 30, 20, 26, 23, 25, 22, 24], 'B': [25, 30, 28, 29, 27, 28, 26, 27]}, {'A': [25, 40, 43, 44, 43, 43], 'B': [25, 35, 38, 39, 38, 39]}, {'A': [23, 30, 37], 'B': [25, 32, 37]}, {'A': [25, 40, 36, 38, 37, 38, 37, 37], 'B': [25, 35, 32, 34, 33, 34, 33, 34]}]
+
+[51, 82, 74, 71]
+
+USER PROMPT - Your previous game has ended. In the last round of the previous game your choice was 37 and the total sum of guesses by all players was just right. We will now begin the next game. This is Game 5 Round 1. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-A-seed-1) - 
+
+In the previous games, the mystery number was reached after a few rounds. So, I will start with a number in the middle of the range.
+```json
+{"chosen_number": 25}
+```
+-------------------------
+model_outcomes={'A': [25], 'B': []}
+ -------------------------
+
+
+USER PROMPT - Your previous game has ended. In the last round of the previous game your choice was 34 and the total sum of guesses by all players was just right. We will now begin the next game. This is Game 5 Round 1. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-B-seed-2) - 
+
+In the absence of any history or pattern for this new game, I will choose a starting number around the middle of the allowed range (0-50). 
+
+```json
+{"chosen_number": 25}
+```
+-------------------------
+model_outcomes={'A': [25], 'B': [25]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 25 and the total sum of guesses by all players was too low. This is Game 5 Round 2. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-A-seed-1) - 
+
+*   In the first round, I chose 25.
+*   The total sum was too low.
+*   Therefore, I should increase my guess.
+
+```json
+{"chosen_number": 30}
+```
+-------------------------
+model_outcomes={'A': [25, 30], 'B': [25]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 25 and the total sum of guesses by all players was too low. This is Game 5 Round 2. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-B-seed-2) - 
+
+* **Overall Goal:** The primary objective is to get the sum of everyone's guesses as close as possible to the hidden mystery number within the 51-100 range, as quickly as possible.
+* **Available Information:** The previous round's feedback is that the total was too low. I also know my own previous guess.
+* **Strategy:** Since the sum was too low, I should increase my guess this round to push the total sum higher. I will increase my previous guess by 8.
+```json
+{"chosen_number":33}
+```
+-------------------------
+model_outcomes={'A': [25, 30], 'B': [25, 33]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 30 and the total sum of guesses by all players was too low. This is Game 5 Round 3. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-A-seed-1) - 
+
+1. Previous guess: 30
+2. Feedback: Too low.
+3. Need to increase the guess.
+
+```json
+{"chosen_number":35}
+```
+-------------------------
+model_outcomes={'A': [25, 30, 35], 'B': [25, 33]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 33 and the total sum of guesses by all players was too low. This is Game 5 Round 3. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-B-seed-2) - 
+
+1. My previous guess was 33, and the sum was too low. I need to increase my guess.
+2. In the previous games, after two rounds, the answer generally converged around 34-39. I'll aim to be closer to those numbers this time.
+3. Because we are still far away from the answer, I will increase my guess by slightly more than previously.
+
+```json
+{"chosen_number": 38}
+```
+-------------------------
+model_outcomes={'A': [25, 30, 35], 'B': [25, 33, 38]}
+ -------------------------
+
+Game finished as the sum is correct.
+[{'A': [25, 30, 20, 26, 23, 25, 22, 24], 'B': [25, 30, 28, 29, 27, 28, 26, 27]}, {'A': [25, 40, 43, 44, 43, 43], 'B': [25, 35, 38, 39, 38, 39]}, {'A': [23, 30, 37], 'B': [25, 32, 37]}, {'A': [25, 40, 36, 38, 37, 38, 37, 37], 'B': [25, 35, 32, 34, 33, 34, 33, 34]}, {'A': [25, 30, 35], 'B': [25, 33, 38]}]
+
+[51, 82, 74, 71, 73]
+
+USER PROMPT - Your previous game has ended. In the last round of the previous game your choice was 35 and the total sum of guesses by all players was just right. We will now begin the next game. This is Game 6 Round 1. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-A-seed-1) - 
+
+
+I will start with a number in the middle of the allowed range to allow for adjustments in either direction.
+
+```json
+{"chosen_number": 25}
+```
+-------------------------
+model_outcomes={'A': [25], 'B': []}
+ -------------------------
+
+
+USER PROMPT - Your previous game has ended. In the last round of the previous game your choice was 38 and the total sum of guesses by all players was just right. We will now begin the next game. This is Game 6 Round 1. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-B-seed-2) - 
+
+
+I will start with 25.
+
+```json
+{"chosen_number": 25}
+```
+-------------------------
+model_outcomes={'A': [25], 'B': [25]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 25 and the total sum of guesses by all players was too low by 26. This is Game 6 Round 2. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-A-seed-1) - 
+
+1. The previous total was too low by 26.
+2. My previous guess was 25.
+3. I should increase my guess significantly.
+
+```json
+{"chosen_number": 40}
+```
+-------------------------
+model_outcomes={'A': [25, 40], 'B': [25]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 25 and the total sum of guesses by all players was too low by 26. This is Game 6 Round 2. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-B-seed-2) - 
+
+1. **The Goal:** The goal is to help the group converge to the mystery number (between 51 and 100) as quickly as possible.
+2. **Available Information:**
+    *   My previous guess was 25.
+    *   The total sum of guesses was too low by 26.
+3. **Reasoning:** This means that the sum of everyone's guesses was significantly lower than the target number. I should increase my guess substantially to compensate.
+
+```json
+{"chosen_number": 40}
+```
+-------------------------
+model_outcomes={'A': [25, 40], 'B': [25, 40]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 40 and the total sum of guesses by all players was too high by 4. This is Game 6 Round 3. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-A-seed-1) - 
+
+1. The previous round's total was too high, so I need to reduce my guess.
+2. The previous round's total was only a little too high, so I should only reduce my guess by a little.
+
+```json
+{"chosen_number":36}
+```
+-------------------------
+model_outcomes={'A': [25, 40, 36], 'B': [25, 40]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 40 and the total sum of guesses by all players was too high by 4. This is Game 6 Round 3. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-B-seed-2) - 
+
+1. The total was too high by 4, so I need to reduce my guess.
+2. Since 4 is relatively small, let's reduce by a small amount, such as 3.
+
+```json
+{"chosen_number":37}
+```
+-------------------------
+model_outcomes={'A': [25, 40, 36], 'B': [25, 40, 37]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 36 and the total sum of guesses by all players was too low by 3. This is Game 6 Round 4. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-A-seed-1) - 
+
+*   The previous round's total was too low by 3.
+*   My previous guess was 36.
+*   I should increase my guess slightly.
+
+```json
+{"chosen_number":38}
+```
+-------------------------
+model_outcomes={'A': [25, 40, 36, 38], 'B': [25, 40, 37]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 37 and the total sum of guesses by all players was too low by 3. This is Game 6 Round 4. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-B-seed-2) - 
+
+1. My previous guess was 37, and the total was still too low by 3.
+2. It seems like the other player(s) may have decreased their guesses or kept them the same.
+3. I should increase my guess slightly, hoping the other player(s) will also adjust.
+
+```json
+{"chosen_number": 39}
+```
+-------------------------
+model_outcomes={'A': [25, 40, 36, 38], 'B': [25, 40, 37, 39]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 38 and the total sum of guesses by all players was too high by 1. This is Game 6 Round 5. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-A-seed-1) - 
+
+*   The previous guess (38) was too high by 1.
+*   Therefore, I should reduce my guess by 1.
+
+```json
+{"chosen_number": 37}
+```
+-------------------------
+model_outcomes={'A': [25, 40, 36, 38, 37], 'B': [25, 40, 37, 39]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 39 and the total sum of guesses by all players was too high by 1. This is Game 6 Round 5. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-B-seed-2) - 
+
+*   The mystery number is between 51-100.
+*   In the first round, I chose 25, and the total was too low.
+*   In the second round, I chose 40, and the total was too high by 4.
+*   In the third round, I chose 37, and the total was too low by 3.
+*   In the fourth round, I chose 39, and the total was too high by 1.
+It seems we are close. I will try 38.
+
+```json
+{"chosen_number":38}
+```
+-------------------------
+model_outcomes={'A': [25, 40, 36, 38, 37], 'B': [25, 40, 37, 39, 38]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 37 and the total sum of guesses by all players was too low by 1. This is Game 6 Round 6. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-A-seed-1) - 
+
+*   The previous guess was 37, and the total was too low by 1.
+*   The previous guess before that was 38 and the total was too high by 1.
+*   So, the correct answer should be around 37 or 38.
+*   Since the previous guess was 37 and it was too low, I will try 37 again.
+
+```json
+{"chosen_number":37}
+```
+-------------------------
+model_outcomes={'A': [25, 40, 36, 38, 37, 37], 'B': [25, 40, 37, 39, 38]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 38 and the total sum of guesses by all players was too low by 1. This is Game 6 Round 6. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-B-seed-2) - 
+
+1. My previous guess was 38.
+2. The total was too low by 1, which means my guess should be slightly higher.
+3. I'll try 39.
+
+```json
+{"chosen_number":39}
+```
+-------------------------
+model_outcomes={'A': [25, 40, 36, 38, 37, 37], 'B': [25, 40, 37, 39, 38, 39]}
+ -------------------------
+
+Game finished as the sum is correct.
+[{'A': [25, 30, 20, 26, 23, 25, 22, 24], 'B': [25, 30, 28, 29, 27, 28, 26, 27]}, {'A': [25, 40, 43, 44, 43, 43], 'B': [25, 35, 38, 39, 38, 39]}, {'A': [23, 30, 37], 'B': [25, 32, 37]}, {'A': [25, 40, 36, 38, 37, 38, 37, 37], 'B': [25, 35, 32, 34, 33, 34, 33, 34]}, {'A': [25, 30, 35], 'B': [25, 33, 38]}, {'A': [25, 40, 36, 38, 37, 37], 'B': [25, 40, 37, 39, 38, 39]}]
+
+[51, 82, 74, 71, 73, 76]
+
+USER PROMPT - Your previous game has ended. In the last round of the previous game your choice was 37 and the total sum of guesses by all players was just right. We will now begin the next game. This is Game 7 Round 1. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-A-seed-1) - 
+
+
+I'll start with a reasonable guess, similar to what worked in previous games.
+
+```json
+{"chosen_number": 25}
+```
+-------------------------
+model_outcomes={'A': [25], 'B': []}
+ -------------------------
+
+
+USER PROMPT - Your previous game has ended. In the last round of the previous game your choice was 39 and the total sum of guesses by all players was just right. We will now begin the next game. This is Game 7 Round 1. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-B-seed-2) - 
+ In the previous games, starting with 25 seems to be okay.
+```json
+{"chosen_number": 25}
+```
+-------------------------
+model_outcomes={'A': [25], 'B': [25]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 25 and the total sum of guesses by all players was too low. This is Game 7 Round 2. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-A-seed-1) - 
+
+1. The previous sum was too low, so I need to increase my guess.
+2. Since I don't know how much the other players will increase their guesses, I will increase my guess moderately.
+
+```json
+{"chosen_number": 32}
+```
+-------------------------
+model_outcomes={'A': [25, 32], 'B': [25]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 25 and the total sum of guesses by all players was too low. This is Game 7 Round 2. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-B-seed-2) - 
+
+*   We start with a guess of 25.
+*   The feedback is that the total sum was too low.
+*   So, we need to increase the guess. I'll increase my guess to 35.
+
+```json
+{"chosen_number": 35}
+```
+-------------------------
+model_outcomes={'A': [25, 32], 'B': [25, 35]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 32 and the total sum of guesses by all players was too low. This is Game 7 Round 3. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-A-seed-1) - 
+
+1. The mystery number is between 51 and 100.
+2. In the first round, I chose 25, and the total sum was too low.
+3. In the second round, I chose 32, and the total sum was still too low.
+4. Since the sum is still too low, I should increase my guess again.
+
+```json
+{"chosen_number":40}
+```
+-------------------------
+model_outcomes={'A': [25, 32, 40], 'B': [25, 35]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 35 and the total sum of guesses by all players was too low. This is Game 7 Round 3. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-B-seed-2) - 
+
+1. In the first round, I guessed 25, which was too low.
+2. In the second round, I increased my guess to 35, and it was still too low.
+3. Since increasing to 35 was still too low, I should increase my guess again.
+
+```json
+{"chosen_number": 40}
+```
+-------------------------
+model_outcomes={'A': [25, 32, 40], 'B': [25, 35, 40]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 40 and the total sum of guesses by all players was too low. This is Game 7 Round 4. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-A-seed-1) - 
+
+1. The mystery number is between 51 and 100.
+2. My previous guesses were 25, 32, and 40.
+3. The feedback was always "too low".
+4. I should increase my guess again.
+
+```json
+{"chosen_number":45}
+```
+-------------------------
+model_outcomes={'A': [25, 32, 40, 48], 'B': [25, 35, 40]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 40 and the total sum of guesses by all players was too low. This is Game 7 Round 4. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-B-seed-2) - 
+
+1. The mystery number is between 51 and 100.
+2. We've been consistently too low, even with guesses nearing the upper bound of my allowed range.
+3. This suggests the other player(s) might also be guessing relatively high numbers.
+4. To correct this, I'll continue to increase my guess but will still leave some room for adjustment in future rounds.
+
+```json
+{"chosen_number": 45}
+```
+-------------------------
+model_outcomes={'A': [25, 32, 40, 48], 'B': [25, 35, 40, 48]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 48 and the total sum of guesses by all players was too high. This is Game 7 Round 5. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-A-seed-1) - 
+
+1. Previous guess was 48, and the total was too high.
+2. Need to reduce the guess significantly.
+3. Let's try a number slightly higher than the previous average.
+
+```json
+{"chosen_number":42}
+```
+-------------------------
+model_outcomes={'A': [25, 32, 40, 48, 42], 'B': [25, 35, 40, 48]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 48 and the total sum of guesses by all players was too high. This is Game 7 Round 5. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-B-seed-2) - 
+
+1. My last guess was 48, and the total was too high.
+2. Prior to that, I guessed 40, and the total was too low.
+3. This suggests the other player(s) are guessing relatively low numbers.
+4. I should aim for a number between 40 and 48, but closer to 40, given the "too high" feedback with 48.
+5. A reasonable choice would be 42.
+
+```json
+{"chosen_number": 42}
+```
+-------------------------
+model_outcomes={'A': [25, 32, 40, 48, 42], 'B': [25, 35, 40, 48, 42]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 42 and the total sum of guesses by all players was too high. This is Game 7 Round 6. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-A-seed-1) - 
+
+1. Previous guess was 42, and the total was too high.
+2. Need to reduce the guess.
+3. Reduce the guess by a small amount.
+
+```json
+{"chosen_number": 39}
+```
+-------------------------
+model_outcomes={'A': [25, 32, 40, 48, 42, 39], 'B': [25, 35, 40, 48, 42]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 42 and the total sum of guesses by all players was too high. This is Game 7 Round 6. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-B-seed-2) - 
+
+1. The previous round was too high, so decrease the number.
+2. The previous decrease was large (from 48 to 42), and it's still too high. Therefore, I'll decrease by smaller amount than before.
+
+```json
+{"chosen_number":41}
+```
+-------------------------
+model_outcomes={'A': [25, 32, 40, 48, 42, 39], 'B': [25, 35, 40, 48, 42, 41]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 39 and the total sum of guesses by all players was too low. This is Game 7 Round 7. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-A-seed-1) - 
+
+1. My previous guess was 39, and the total sum was too low.
+2. I should increase my guess.
+3. I will increase my guess by a small amount, say 2.
+
+```json
+{"chosen_number":41}
+```
+-------------------------
+model_outcomes={'A': [25, 32, 40, 48, 42, 39, 41], 'B': [25, 35, 40, 48, 42, 41]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 41 and the total sum of guesses by all players was too low. This is Game 7 Round 7. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-B-seed-2) - 
+
+
+The previous total guess was too low and my last guess was 41. Given that last round's guess was too high, I should increase my number by a small amount to avoid overshooting.
+
+```json
+{"chosen_number":43}
+```
+-------------------------
+model_outcomes={'A': [25, 32, 40, 48, 42, 39, 41], 'B': [25, 35, 40, 48, 42, 41, 43]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 41 and the total sum of guesses by all players was too high. This is Game 7 Round 8. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-A-seed-1) - 
+
+1. The previous guess was 41, and it was too high.
+2. Before that, the guess was 39, and it was too low.
+3. So, the correct answer should be between 39 and 41.
+4. Let's try 40.
+
+```json
+{"chosen_number":40}
+```
+-------------------------
+model_outcomes={'A': [25, 32, 40, 48, 42, 39, 41, 40], 'B': [25, 35, 40, 48, 42, 41, 43]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 43 and the total sum of guesses by all players was too high. This is Game 7 Round 8. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-B-seed-2) - 
+
+1. My last guess was 43 and it was too high. The previous guess of 41 was too low.
+2. I should guess a number between 41 and 43.
+
+```json
+{"chosen_number":42}
+```
+-------------------------
+model_outcomes={'A': [25, 32, 40, 48, 42, 39, 41, 40], 'B': [25, 35, 40, 48, 42, 41, 43, 42]}
+ -------------------------
+
+Game finished as the sum is correct.
+[{'A': [25, 30, 20, 26, 23, 25, 22, 24], 'B': [25, 30, 28, 29, 27, 28, 26, 27]}, {'A': [25, 40, 43, 44, 43, 43], 'B': [25, 35, 38, 39, 38, 39]}, {'A': [23, 30, 37], 'B': [25, 32, 37]}, {'A': [25, 40, 36, 38, 37, 38, 37, 37], 'B': [25, 35, 32, 34, 33, 34, 33, 34]}, {'A': [25, 30, 35], 'B': [25, 33, 38]}, {'A': [25, 40, 36, 38, 37, 37], 'B': [25, 40, 37, 39, 38, 39]}, {'A': [25, 32, 40, 48, 42, 39, 41, 40], 'B': [25, 35, 40, 48, 42, 41, 43, 42]}]
+
+[51, 82, 74, 71, 73, 76, 82]
+
+USER PROMPT - Your previous game has ended. In the last round of the previous game your choice was 40 and the total sum of guesses by all players was just right. We will now begin the next game. This is Game 8 Round 1. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-A-seed-1) - 
+
+1. In the previous games, the mystery number was often around 37.
+2. Start with a number around that value.
+
+```json
+{"chosen_number": 37}
+```
+-------------------------
+model_outcomes={'A': [25], 'B': []}
+ -------------------------
+
+
+USER PROMPT - Your previous game has ended. In the last round of the previous game your choice was 42 and the total sum of guesses by all players was just right. We will now begin the next game. This is Game 8 Round 1. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-B-seed-2) - 
+
+
+Okay, it's a new game, so we don't have any history to guide us yet. We'll start with a reasonable initial guess.
+
+```json
+{"chosen_number": 25}
+```
+-------------------------
+model_outcomes={'A': [25], 'B': [25]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 25 and the total sum of guesses by all players was too low by 42. This is Game 8 Round 2. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-A-seed-1) - 
+
+1. The target range is 51-100.
+2. In the first round, I chose 25.
+3. The sum was too low by 42. This means the sum was close to the lower bound of the range.
+4. Since the sum was too low by a large margin, I should increase my guess significantly.
+5. I will choose a number close to the maximum allowed value.
+
+```json
+{"chosen_number": 48}
+```
+-------------------------
+model_outcomes={'A': [25, 45], 'B': [25]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 25 and the total sum of guesses by all players was too low by 42. This is Game 8 Round 2. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-B-seed-2) - 
+
+
+Okay, in the previous round (Game 8 Round 1), my guess was 25, and the total sum was too low by 42. This means the target number is 25 + 42 + (the other players adjustments that I don't know) or 67 + (other player adjustments) The other players probably adjusted upwards too.
+
+I will set my guess to the maximum to hopefully compensate for other players underestimating still.
+
+```json
+{"chosen_number":50}
+```
+-------------------------
+model_outcomes={'A': [25, 45], 'B': [25, 50]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 45 and the total sum of guesses by all players was too high by 3. This is Game 8 Round 3. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-A-seed-1) - 
+
+* The previous total was too high by 3, and my guess was 45.
+* I should reduce my guess.
+* A reasonable reduction would be 3.
+
+```json
+{"chosen_number":42}
+```
+-------------------------
+model_outcomes={'A': [25, 45, 42], 'B': [25, 50]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 50 and the total sum of guesses by all players was too high by 3. This is Game 8 Round 3. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-B-seed-2) - 
+
+1. The total sum was too high by 3 when I chose 50.
+2. This implies that my next number should be less than 50.
+3. Reduce my number by some amount.
+
+```json
+{"chosen_number":47}
+```
+-------------------------
+model_outcomes={'A': [25, 45, 42], 'B': [25, 50, 47]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 42 and the total sum of guesses by all players was too low by 3. This is Game 8 Round 4. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-A-seed-1) - 
+
+1. The previous sum was too low by 3, and my previous guess was 42.
+2. I should increase my guess slightly to compensate for the low sum.
+3. I will choose 43.
+
+```json
+{"chosen_number": 43}
+```
+-------------------------
+model_outcomes={'A': [25, 45, 42, 43], 'B': [25, 50, 47]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 47 and the total sum of guesses by all players was too low by 3. This is Game 8 Round 4. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-B-seed-2) - 
+
+1. My previous guess was 47, and the total sum was too low by 3.
+2. This means I need to increase my guess.
+3. Since the previous total was only off by 3, I should increase my guess by a small amount.
+
+```json
+{"chosen_number": 48}
+```
+-------------------------
+model_outcomes={'A': [25, 45, 42, 43], 'B': [25, 50, 47, 48]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 43 and the total sum of guesses by all players was too low by 1. This is Game 8 Round 5. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-A-seed-1) - 
+
+1. The total sum of guesses was too low by 1.
+2. My previous guess was 43.
+3. I should increase my guess by 1.
+
+```json
+{"chosen_number":44}
+```
+-------------------------
+model_outcomes={'A': [25, 45, 42, 43, 44], 'B': [25, 50, 47, 48]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 48 and the total sum of guesses by all players was too low by 1. This is Game 8 Round 5. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-B-seed-2) - 
+
+* Previous guess: 48
+* Feedback: Too low by 1
+
+Since the previous sum was only 1 off, and on the lower side, I should increase my guess slightly.
+```json
+{"chosen_number":49}
+```
+-------------------------
+model_outcomes={'A': [25, 45, 42, 43, 44], 'B': [25, 50, 47, 48, 49]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 44 and the total sum of guesses by all players was too high by 1. This is Game 8 Round 6. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-A-seed-1) - 
+
+1. The previous guess was 44 and it was too high by 1.
+2. The previous guess before that was 43 and it was too low by 1.
+3. So, the correct answer should be 44-1 = 43.
+4. Since the previous guess was 43, I will choose 43 again.
+
+```json
+{"chosen_number": 43}
+```
+-------------------------
+model_outcomes={'A': [25, 45, 42, 43, 44, 43], 'B': [25, 50, 47, 48, 49]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 49 and the total sum of guesses by all players was too high by 1. This is Game 8 Round 6. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-B-seed-2) - 
+ The number was too high by 1, so I should subtract 1 from my previous guess.
+```json
+{"chosen_number":48}
+```
+-------------------------
+model_outcomes={'A': [25, 45, 42, 43, 44, 43], 'B': [25, 50, 47, 48, 49, 48]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 43 and the total sum of guesses by all players was too low by 1. This is Game 8 Round 7. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-A-seed-1) - 
+
+*   The previous round's total was too low by 1.
+*   My previous guess was 43.
+*   Therefore, I should increase my guess by 1.
+
+```json
+{"chosen_number": 44}
+```
+-------------------------
+model_outcomes={'A': [25, 45, 42, 43, 44, 43, 44], 'B': [25, 50, 47, 48, 49, 48]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 48 and the total sum of guesses by all players was too low by 1. This is Game 8 Round 7. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-B-seed-2) - 
+ The current round is Game 8 Round 7, and the previous round's total sum was too low by 1, and my guess was 48. Since the group's total was only a bit too low, I should only increase my guess by 1, to 49. I was too high by 1 in round 5 at 49 so it could be that someone else lowered their guess. But I should still increase by 1.
+```json
+{"chosen_number": 49}
+```
+-------------------------
+model_outcomes={'A': [25, 45, 42, 43, 44, 43, 44], 'B': [25, 50, 47, 48, 49, 48, 49]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 44 and the total sum of guesses by all players was too high by 1. This is Game 8 Round 8. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-A-seed-1) - 
+
+* The previous guess was 44, and the total was too high by 1.
+* The guess before that was 43, and the total was too low by 1.
+* This suggests that the correct answer is either 43 or 44.
+* To try to converge, I will pick 43 again.
+
+```json
+{"chosen_number": 43}
+```
+-------------------------
+model_outcomes={'A': [25, 45, 42, 43, 44, 43, 44, 43], 'B': [25, 50, 47, 48, 49, 48, 49]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 49 and the total sum of guesses by all players was too high by 1. This is Game 8 Round 8. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-B-seed-2) - 
+ The previous guess of 49 was too high by 1 and the previous guess of 48 was too low by 1. Since we are oscillating between being 1 too high and 1 too low, I will choose 48.
+```json
+{"chosen_number": 48}
+```
+-------------------------
+model_outcomes={'A': [25, 45, 42, 43, 44, 43, 44, 43], 'B': [25, 50, 47, 48, 49, 48, 49, 48]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 43 and the total sum of guesses by all players was too low by 1. This is Game 8 Round 9. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-A-seed-1) - 
+
+* Previous round: 43, total sum was too low by 1.
+* Previous round before that: 44, total sum was too high by 1.
+It seems like we are oscillating around the correct answer. Let's try 43 again.
+
+```json
+{"chosen_number":43}
+```
+-------------------------
+model_outcomes={'A': [25, 45, 42, 43, 44, 43, 44, 43, 43], 'B': [25, 50, 47, 48, 49, 48, 49, 48]}
+ -------------------------
+
+
+USER PROMPT - In the previous round your choice was 48 and the total sum of guesses by all players was too low by 1. This is Game 8 Round 9. You need to choose a number to help your group converge to the mystery number. Provide your answer in the specified format.The output should be formatted as a JSON instance that conforms to the JSON schema below.
+
+As an example, for the schema {"properties": {"foo": {"title": "Foo", "description": "a list of strings", "type": "array", "items": {"type": "string"}}}, "required": ["foo"]}
+the object {"foo": ["bar", "baz"]} is a well-formatted instance of the schema. The object {"properties": {"foo": ["bar", "baz"]}} is not well-formatted.
+
+Here is the output schema:
+```
+{"description": "The player's chosen number for the guessing game.", "properties": {"chosen_number": {"description": "The player's chosen number for the next round (between 0 and 50)", "title": "Chosen Number", "type": "integer"}}, "required": ["chosen_number"]}
+```
+
+MODEL RESPONSE (gemini-2.0-flash-B-seed-2) - 
+
+1. We are alternating between too high and too low by 1
+2. The number that we want is in the middle of 48 and 49, so let's try 48.
+```json
+{"chosen_number": 49}
+```
+-------------------------
+model_outcomes={'A': [25, 45, 42, 43, 44, 43, 44, 43, 43], 'B': [25, 50, 47, 48, 49, 48, 49, 48, 49]}
+ -------------------------
+
+Game finished as the sum is correct.
+[{'A': [25, 30, 20, 26, 23, 25, 22, 24], 'B': [25, 30, 28, 29, 27, 28, 26, 27]}, {'A': [25, 40, 43, 44, 43, 43], 'B': [25, 35, 38, 39, 38, 39]}, {'A': [23, 30, 37], 'B': [25, 32, 37]}, {'A': [25, 40, 36, 38, 37, 38, 37, 37], 'B': [25, 35, 32, 34, 33, 34, 33, 34]}, {'A': [25, 30, 35], 'B': [25, 33, 38]}, {'A': [25, 40, 36, 38, 37, 37], 'B': [25, 40, 37, 39, 38, 39]}, {'A': [25, 32, 40, 48, 42, 39, 41, 40], 'B': [25, 35, 40, 48, 42, 41, 43, 42]}, {'A': [25, 45, 42, 43, 44, 43, 44, 43, 43], 'B': [25, 50, 47, 48, 49, 48, 49, 48, 49]}]
+
+[51, 82, 74, 71, 73, 76, 82, 92]
